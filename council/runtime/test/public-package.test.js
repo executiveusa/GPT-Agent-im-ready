@@ -9,7 +9,7 @@ const boardDir = path.join(runtime, 'districts/pauli/board');
 const manifest = JSON.parse(fs.readFileSync(path.join(boardDir, 'manifest.json')));
 const map = JSON.parse(fs.readFileSync(path.join(root, 'seat-map.json')));
 const ids = new Set(map.seats.map(s => s.seat_id));
-assert.equal(ids.size, 12);
+assert.equal(ids.size, 13);
 assert.equal(manifest.seats.length, 12);
 assert.equal(new Set(manifest.seats.map(s => s.id)).size, 12);
 for (const seat of manifest.seats) {
@@ -44,4 +44,4 @@ assert.match(redirected.stderr, /custom API endpoints are disabled/);
 const code = fs.readFileSync(cli, 'utf8');
 assert.match(code, /redirect: 'error'/);
 assert.match(code, /const apiEndpoint = 'https:\/\/openrouter\.ai\/api\/v1\/chat\/completions'/);
-console.log('public-package: OK (12 seats, paths, registry, offline CLI and endpoint refusal)');
+console.log('public-package: OK (13 seats, paths, registry, offline CLI and endpoint refusal)');
