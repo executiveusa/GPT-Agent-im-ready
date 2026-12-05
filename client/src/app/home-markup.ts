@@ -55,7 +55,7 @@ export const HOME_HTML = `<!-- Header -->
       </div>
 
       <p class="hero-lead hero-fade">
-        Call in a seat for pricing, sales language, marketing or software. Each one answers from its own research. A judge weighs the answers and decides.
+        Call in a seat to argue the question. Each one answers from its own research. A judge weighs the answers and decides.
       </p>
 
       <div class="hero-buttons hero-fade">
@@ -161,8 +161,8 @@ export const HOME_HTML = `<!-- Header -->
                     </svg>
                   </span>
                   <div>
-                    <span class="seat-name">Pricing &amp; offers</span>
-                    <span class="seat-role">The offer, the tier, the trade</span>
+                    <span class="seat-name">Phil Jones</span>
+                    <span class="seat-role">Exact phrases, 75 sources</span>
                   </div>
                 </div>
               </td>
@@ -179,8 +179,8 @@ export const HOME_HTML = `<!-- Header -->
                     </svg>
                   </span>
                   <div>
-                    <span class="seat-name">Sales language</span>
-                    <span class="seat-role">How the argument lands</span>
+                    <span class="seat-name">Alex Hormozi</span>
+                    <span class="seat-role">515 source titles</span>
                   </div>
                 </div>
               </td>
@@ -197,8 +197,8 @@ export const HOME_HTML = `<!-- Header -->
                     </svg>
                   </span>
                   <div>
-                    <span class="seat-name">Marketing</span>
-                    <span class="seat-role">The message and the channel</span>
+                    <span class="seat-name">Seth Godin</span>
+                    <span class="seat-role">20 books</span>
                   </div>
                 </div>
               </td>
@@ -214,8 +214,8 @@ export const HOME_HTML = `<!-- Header -->
                     </svg>
                   </span>
                   <div>
-                    <span class="seat-name">Building software</span>
-                    <span class="seat-role">The build and the trade-off</span>
+                    <span class="seat-name">Matt Pocock</span>
+                    <span class="seat-role">30 sources</span>
                   </div>
                 </div>
               </td>
@@ -233,7 +233,7 @@ export const HOME_HTML = `<!-- Header -->
                   </span>
                   <div>
                     <span class="seat-name">The Skeptic</span>
-                    <span class="seat-role">The seat that argues against</span>
+                    <span class="seat-role">Persona only, no corpus</span>
                   </div>
                 </div>
               </td>
@@ -252,7 +252,7 @@ export const HOME_HTML = `<!-- Header -->
                     </svg>
                   </span>
                   <div>
-                    <span class="seat-name">The Judge</span>
+                    <span class="seat-name">Senra judge</span>
                     <span class="seat-role">Weighs the answers and decides</span>
                   </div>
                 </div>
@@ -317,7 +317,7 @@ npm test</pre>
                   <rect x="3" y="13" width="8" height="8" rx="2"/>
                   <rect x="13" y="13" width="8" height="8" rx="2"/>
                 </svg>
-                <span>Pricing</span>
+                <span>Phil Jones</span>
               </div>
               <div class="roster-item">
                 <svg viewBox="0 0 24 24" fill="#1d1e1b" aria-hidden="true">
@@ -325,7 +325,7 @@ npm test</pre>
                   <rect x="3" y="10.25" width="13.5" height="3.5" rx="1.5"/>
                   <rect x="3" y="16.5" width="9" height="3.5" rx="1.5"/>
                 </svg>
-                <span>Sales</span>
+                <span>Hormozi</span>
               </div>
               <div class="roster-item">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -333,14 +333,14 @@ npm test</pre>
                   <path d="M9.8 8.3a2.2 2.2 0 0 1 4.2.9c0 1.2-1.5 1.6-1.9 2.3-.1.2-.1.4-.1.7" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
                   <circle cx="12" cy="14.6" r="1" fill="#ffffff"/>
                 </svg>
-                <span>Marketing</span>
+                <span>Seth Godin</span>
               </div>
               <div class="roster-item">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                   <path d="M9 18h6M10 21h4M12 3a6.5 6.5 0 0 0-4 11.6c.7.6 1 1.4 1 2.4h6c0-1 .3-1.8 1-2.4A6.5 6.5 0 0 0 12 3z" fill="#1d1e1b" stroke="#1d1e1b" stroke-width="1.2"/>
                   <path d="M10.2 10.5c0-1 .8-1.8 1.8-1.8s1.8.8 1.8 1.8c0 1-.8 1.5-1.8 2.2v1.8" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
                 </svg>
-                <span>Software</span>
+                <span>Pocock</span>
               </div>
               <div class="roster-item">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -377,7 +377,7 @@ npm test</pre>
                       <rect x="3" y="13" width="8" height="8" rx="2"/>
                       <rect x="13" y="13" width="8" height="8" rx="2"/>
                     </svg>
-                    <span>Pricing &amp; offers</span>
+                    <span>Phil Jones</span>
                   </div>
                   <div class="participant-row">
                     <svg viewBox="0 0 24 24" fill="#1d1e1b" aria-hidden="true">
@@ -385,7 +385,7 @@ npm test</pre>
                       <rect x="3" y="10.25" width="13.5" height="3.5" rx="1.5"/>
                       <rect x="3" y="16.5" width="9" height="3.5" rx="1.5"/>
                     </svg>
-                    <span>Sales language</span>
+                    <span>Alex Hormozi</span>
                   </div>
                   <div class="participant-row">
                     <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -393,14 +393,14 @@ npm test</pre>
                       <path d="M9.8 8.3a2.2 2.2 0 0 1 4.2.9c0 1.2-1.5 1.6-1.9 2.3-.1.2-.1.4-.1.7" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
                       <circle cx="12" cy="14.6" r="1" fill="#ffffff"/>
                     </svg>
-                    <span>Marketing</span>
+                    <span>Seth Godin</span>
                   </div>
                   <div class="participant-row">
                     <svg viewBox="0 0 24 24" aria-hidden="true">
                       <path d="M9 18h6M10 21h4M12 3a6.5 6.5 0 0 0-4 11.6c.7.6 1 1.4 1 2.4h6c0-1 .3-1.8 1-2.4A6.5 6.5 0 0 0 12 3z" fill="#1d1e1b" stroke="#1d1e1b" stroke-width="1.2"/>
                       <path d="M10.2 10.5c0-1 .8-1.8 1.8-1.8s1.8.8 1.8 1.8c0 1-.8 1.5-1.8 2.2v1.8" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
                     </svg>
-                    <span>Building software</span>
+                    <span>Matt Pocock</span>
                   </div>
                 </div>
               </div>
