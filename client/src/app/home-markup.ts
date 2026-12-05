@@ -55,7 +55,7 @@ export const HOME_HTML = `<!-- Header -->
       </div>
 
       <p class="hero-lead hero-fade">
-        Any agent can call in a seat for pricing, sales language, marketing or software. Each one answers from its own research. A judge weighs the answers and decides.
+        Call in a seat for pricing, sales language, marketing or software. Each one answers from its own research. A judge weighs the answers and decides.
       </p>
 
       <div class="hero-buttons hero-fade">
@@ -99,13 +99,7 @@ export const HOME_HTML = `<!-- Header -->
               </span>
             </div>
 
-            <div class="console-row-4-main console-seq" data-seq="4">
-              <span class="via-stack">
-                <span>VIA</span>
-                <span>API</span>
-              </span>
-              <span>MCP</span>
-            </div>
+            
           </div>
         </div>
       </div>
@@ -431,7 +425,7 @@ npm test</pre>
     <section class="column chapter" id="working-day" aria-labelledby="day-heading">
       <div class="chapter-header">
         <h2 class="chapter-title" id="day-heading">A working day</h2>
-        <p class="chapter-subline">The council shows up wherever the agent already works.</p>
+        <p class="chapter-subline">Where the council fits in a normal day of work.</p>
       </div>
 
       <div class="chapter-content">
