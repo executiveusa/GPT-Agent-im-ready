@@ -34,6 +34,7 @@ that folder) maps every seat ID to its exact files in both places.
 - seth/ - Seth Godin (20 books). book list (no profile yet).
 - hormozi/ - Alex Hormozi (Hormozi + MoreMozi channels). 515 source titles (no profile yet).
 - nick-saraev/ - Nick Saraev (@nicksaraev + @nicksaraevdaily). 169 sources (no profile yet).
+- phil-jones/ - Phil Jones, Exactly What to Say (@exactlywhattosay). 75 sources (no profile yet).
 - skeptic/ - The Skeptic (persona-only). persona note (no corpus).
 
 ## Boundaries
