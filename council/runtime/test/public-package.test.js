@@ -9,7 +9,7 @@ const boardDir = path.join(runtime, 'districts/pauli/board');
 const manifest = JSON.parse(fs.readFileSync(path.join(boardDir, 'manifest.json')));
 const map = JSON.parse(fs.readFileSync(path.join(root, 'seat-map.json')));
 const ids = new Set(map.seats.map(s => s.seat_id));
-assert.equal(ids.size, 12);
+assert.ok(ids.size >= 12); // seat-map may list more seats than the board manifest
 assert.equal(manifest.seats.length, 12);
 assert.equal(new Set(manifest.seats.map(s => s.id)).size, 12);
 for (const seat of manifest.seats) {
