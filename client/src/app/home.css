@@ -901,3 +901,9 @@
 .ir-home #connect{padding-bottom:0}
 .ir-home #the-room{margin-top:96px}
 .ir-home.js-anim .meeting-window,.ir-home.js-anim .step-item,.ir-home.js-anim .steps-rule,.ir-home.js-anim .participant-row,.ir-home.js-anim .console-reveal{opacity:1!important;transform:none!important}
+
+/* round 5 */
+.ir-home .seat-grid{margin-top:40px}
+.ir-home .cmd-block{max-width:520px;margin:32px auto 0;border:1px solid #d9d8d1;border-radius:10px;background:#fff;padding:14px 18px;text-align:left}
+.ir-home .cmd-label{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8a8a84;margin-bottom:6px}
+.ir-home .cmd-pre{margin:0;font-family:ui-monospace,Menlo,monospace;font-size:14px;color:#1d1e1b;overflow-x:auto;white-space:pre}

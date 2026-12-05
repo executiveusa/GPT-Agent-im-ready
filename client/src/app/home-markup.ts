@@ -128,8 +128,9 @@ export const HOME_HTML = `<!-- Header -->
     <section class="column chapter" id="connect" aria-labelledby="connect-heading">
       <div class="chapter-header">
         <h2 class="chapter-title" id="connect-heading">Run it</h2>
-        <p class="chapter-subline">The council runtime ships in this repo. <code>cd council/runtime &amp;&amp; npm test</code> checks it offline with canned model replies. An API and MCP server are in progress.</p>
+        <p class="chapter-subline">The council runtime ships in this repo. One command checks it offline with canned model replies. An API and MCP server are in progress.</p>
       </div>
+      <div class="cmd-block"><span class="cmd-label">Offline check</span><pre class="cmd-pre">cd council/runtime &amp;&amp; npm test</pre></div>
     </section>
     <!-- Chapter 4: The meeting room -->
     <section class="column chapter" id="the-room" aria-labelledby="room-heading">
