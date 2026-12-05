@@ -33,6 +33,7 @@ that folder) maps every seat ID to its exact files in both places.
 - boring-marketer/ - The Boring Marketer (@boringmarketer). 20 sources (no profile yet).
 - seth/ - Seth Godin (20 books). book list (no profile yet).
 - hormozi/ - Alex Hormozi (Hormozi + MoreMozi channels). 515 source titles (no profile yet).
+- nick-saraev/ - Nick Saraev (@nicksaraev + @nicksaraevdaily). 169 sources (no profile yet).
 - skeptic/ - The Skeptic (persona-only). persona note (no corpus).
 
 ## Boundaries

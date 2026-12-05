@@ -1,0 +1,186 @@
+# Nick Saraev - source index
+169 sources captured 2026-12-04: 75 long-form (@nicksaraev), 19 Shorts (@nicksaraev, all it has), 75 long-form (@nicksaraevdaily; no Shorts on that channel). Transcripts stay in the owner's Google Drive under his own sharing settings and are not republished here.
+
+## @nicksaraev long-form
+
+| # | Title | Link |
+|---|---|---|
+| 001 | 17 Github Repos That Feel Illegal to Know in 2027 | https://www.youtube.com/watch?v=YGg5bBlA5bE |
+| 002 | This NEW Claude Update Literally Changed Everything | https://www.youtube.com/watch?v=F7QcpCl0Lg4 |
+| 003 | The CIA Hack Was a Test Run.. You're Next. | https://www.youtube.com/watch?v=pdRDp3iULGk |
+| 004 | Claude is eating the world | https://www.youtube.com/watch?v=4TnNitqm8uM |
+| 005 | GPT-6.2 Astra Just Dropped, And It's Not Great | https://www.youtube.com/watch?v=JePtqPwfD6M |
+| 006 | Something strange is happening to the internet | https://www.youtube.com/watch?v=kM7lnhS_uE8 |
+| 007 | It's Happening. Robots Just Took Another Blue Collar Job | https://www.youtube.com/watch?v=EMysvWtyK0o |
+| 008 | The Highest-Paying Careers for The Next 2+ Years | https://www.youtube.com/watch?v=Pyl5yyT7h-g |
+| 009 | Jensen Just Popped The AI Bubble | https://www.youtube.com/watch?v=PvhjesKPASs |
+| 010 | I Threw $1000 at Fable 5.2 to Build The Coolest Demos Possible | https://www.youtube.com/watch?v=wpFw66kKixU |
+| 011 | 13 INSANE Things You Can Build w/ Claude Fable 5.2 | https://www.youtube.com/watch?v=5mA9Hab09Do |
+| 012 | Anthropic has just DROPPED A NUKE! (Fable 5.2) | https://www.youtube.com/watch?v=foCBPrpbO68 |
+| 013 | 13 AI Hacks That Will Actually Improve Your Life | https://www.youtube.com/watch?v=yMKHtJpgZzc |
+| 014 | How The #1 AI Engineer in The World Actually Uses AI | https://www.youtube.com/watch?v=3wCkFtIz88g |
+| 015 | 33 Life-Changing Ways to Use Claude in 2027 | https://www.youtube.com/watch?v=KDyPHt4lW60 |
+| 016 | THE world's shortest Claude Code course (5 mins) | https://www.youtube.com/watch?v=8c6JZ18W0Bo |
+| 017 | Why Big Corporations are Secretly Shifting to Chinese AI Models | https://www.youtube.com/watch?v=rl6QMOrwY5w |
+| 018 | OpenAI Made Vibe Coding Too Cheap It Feels Unfair | https://www.youtube.com/watch?v=lPo36U3q3h0 |
+| 019 | The Biggest Faceless Content Opportunity: AI Vtuber Avatars | https://www.youtube.com/watch?v=U3BAkWPA2gw |
+| 020 | How I'd Make $12,373/Mo as an AI Consultant in 2027 (Course) | https://www.youtube.com/watch?v=25KVZUg56_s |
+| 021 | Anthropic is Going Public.. And They're Warning Us | https://www.youtube.com/watch?v=Lxkb4gd041I |
+| 022 | I Tested China's New Model vs Claude Opus 5.5 (Kimi K3.1) | https://www.youtube.com/watch?v=OBzWl3Bw1JY |
+| 023 | What I'd Learn Instead of Prompt Engineering in 2027? | https://www.youtube.com/watch?v=cSdTCIKrUiE |
+| 024 | The Death Of The Open Internet | https://www.youtube.com/watch?v=2iMdoDZap7c |
+| 025 | 70% Of Internet Hacked By AI | https://www.youtube.com/watch?v=wtTd8PJPMVg |
+| 026 | A Guide to Becoming a Solopreneur w/ Claude in 2027 | https://www.youtube.com/watch?v=wNyge-SHo1o |
+| 027 | What Actually Happens Inside ChatGPT When You Ask It Something | https://www.youtube.com/watch?v=hhHkaZRwBBU |
+| 028 | Anthropic Just Announced the End of Capitalism. | https://www.youtube.com/watch?v=wJu9-KDM41o |
+| 029 | The NEW Way to Build a Second Brain w/ Claude (2027) | https://www.youtube.com/watch?v=LP7bfT4vOlo |
+| 030 | AI is literally a scam | https://www.youtube.com/watch?v=aAs7XN_9q58 |
+| 031 | The Last AI Roadmap Video You’ll Ever Watch | https://www.youtube.com/watch?v=KjKlBvX9G7w |
+| 032 | How to Survive the Next 2 Years of AI | https://www.youtube.com/watch?v=X1ObmRAgp5A |
+| 033 | How to Use AI Like The Top 1% | https://www.youtube.com/watch?v=He-NyJjzWM0 |
+| 034 | Can Claude Run a $1M/Yr Business? I Tested It on Mine.. | https://www.youtube.com/watch?v=rvkjS3YoVio |
+| 035 | I Tested The Viral Github Repo That Reverse Engineers Anything | https://www.youtube.com/watch?v=dAzs_rU6080 |
+| 036 | HOLY SH*T.. Claude just built me AOT x Minecraft video game | https://www.youtube.com/watch?v=LD0NxqDcDiY |
+| 037 | I Spent 24 Hours Testing Haiku 5.5: Here Are The Results | https://www.youtube.com/watch?v=DMQEPzSxGVk |
+| 038 | AI HARNESS: An In-Depth Explanation | https://www.youtube.com/watch?v=lNum1UFDYn0 |
+| 039 | What I'd Learn Instead of AI Automation in 2027 | https://www.youtube.com/watch?v=638GQZ9UZ4w |
+| 040 | AI can teach you almost ANYTHING.. Here is how | https://www.youtube.com/watch?v=FSXHk4hMrY8 |
+| 041 | GPT-6-Astra on The New ULTRAFAST $500 Plan Is Scary... | https://www.youtube.com/watch?v=KtMMRcEj1sk |
+| 042 | AI News is Just Modern-Day P*rn | https://www.youtube.com/watch?v=x55Fj_syFcI |
+| 043 | I spent $31,141 and 1000+ hrs on Claude Code to Learn This | https://www.youtube.com/watch?v=45K3zHckCnQ |
+| 044 | Recent AI advancements terrify me | https://www.youtube.com/watch?v=DtfwNoL7Ndw |
+| 045 | I Found a Way To Use AI Agents Like Codex Completely For FREE | https://www.youtube.com/watch?v=IJS08TVGut0 |
+| 046 | I Uploaded A Fruit Fly Brain To Reply To My Emails | https://www.youtube.com/watch?v=GmCbzlb091A |
+| 047 | I Think GPT-6-Astra Just Changed YouTube | https://www.youtube.com/watch?v=MujaqZS9wtM |
+| 048 | The most important video you'll ever watch in the age of AI | https://www.youtube.com/watch?v=QLLuZbuTIRc |
+| 049 | Fable 5.1 Just Dropped. It's Not Even Close. | https://www.youtube.com/watch?v=yeWi6YdDOMM |
+| 050 | Codex: ChatGPT Agentic AI FULL COURSE 2027 (100% FREE, 5hrs) | https://www.youtube.com/watch?v=DJZISqryDfw |
+| 051 | Claude Code for Marketing FULL COURSE 2027 (100% FREE, 6hrs) | https://www.youtube.com/watch?v=yulWjh3rq28 |
+| 052 | The Viral $1 Website Effect That Looks Like $10K (Tutorial) | https://www.youtube.com/watch?v=KDkR0cJRiJk |
+| 053 | I Spent $400 Benching Opus-5. Here's What It Can Do | https://www.youtube.com/watch?v=k1DTxuBur-Y |
+| 054 | Do not talk to Claude's new voice mode | https://www.youtube.com/watch?v=ikxxjRWX0Yg |
+| 055 | Kimi K3 Designs Websites That Feel Like MOVIES For Just $1 | https://www.youtube.com/watch?v=0zlwXSVmoeg |
+| 056 | Cerebras Killed Notion, Obsidian, and Your "Second Brain" | https://www.youtube.com/watch?v=eCx3SSCcISo |
+| 057 | I Tested Kimi K3 So You Don't Have To... | https://www.youtube.com/watch?v=To0kYStFS3I |
+| 058 | A Practical AI Agent Workflow For Companies In 2027 (Guide) | https://www.youtube.com/watch?v=8rVQuZlRaqo |
+| 059 | I Gave GPT-5.6-Sol Unlimited Money to Make Ads (+ Results) | https://www.youtube.com/watch?v=rbUFFMtKcaQ |
+| 060 | $20,354/m, solo, while working a 9-to-5 | https://www.youtube.com/watch?v=DbZotE0Ch0g |
+| 061 | How to Use Fable In Every Aspect Of Your Life | https://www.youtube.com/watch?v=aPUvTP5NIUI |
+| 062 | Fable 5 Is Back. Use It To Print With These $10K Websites | https://www.youtube.com/watch?v=h6G9R4UxR6g |
+| 063 | NEW Fable 5 API Usage Exploit (Reduce Costs Immediately) | https://www.youtube.com/watch?v=dzfFN0RgPlI |
+| 064 | The BEST AI Video Strategy No One Is Using | https://www.youtube.com/watch?v=7Su6W_FlUbk |
+| 065 | I spent $1,486 on Fable tokens so you don't have to | https://www.youtube.com/watch?v=aif87UYCxOo |
+| 066 | GLM-5.2 is Basically Opus (For 1/5 the Price) | https://www.youtube.com/watch?v=KAnDbJhNJ4E |
+| 067 | I Built a $1M/y SaaS with Claude Code, Here's How | https://www.youtube.com/watch?v=K65vd9EYbDU |
+| 068 | Build Apps w/ Claude Code FULL COURSE 2027 (100% FREE) | https://www.youtube.com/watch?v=BMMcmmnjrM8 |
+| 069 | How to Use Claude Code for FREE (2026) | https://www.youtube.com/watch?v=U6gg_bi1I70 |
+| 070 | Claude Opus-4.7 Just Dropped, And... | https://www.youtube.com/watch?v=WVQ0lPiWsHQ |
+| 071 | Claude Routines Just Dropped, And It's Perfect | https://www.youtube.com/watch?v=j3aXJNu9804 |
+| 072 | Claude Managed Agents Just Dropped, And It Kills n8n | https://www.youtube.com/watch?v=Ob5Vu-gD3mo |
+| 073 | Claude Mythos Preview: Everything You Need to Know | https://www.youtube.com/watch?v=oCuttuCQmZg |
+| 074 | Paperclip Sucks, Actually | https://www.youtube.com/watch?v=QufcrM79snw |
+| 075 | CLAUDE CODE ADVANCED FULL COURSE (3 HOURS) | https://www.youtube.com/watch?v=UPtmKh1vMN8 |
+
+## @nicksaraev Shorts
+
+| # | Title | Link |
+|---|---|---|
+| 001 | OpenAI Just Dropped Dots, Your Own AI Agent That Works for You 24/7 | https://www.youtube.com/watch?v=bH9jjQL9DB0 |
+| 002 | How to Overcome Limiting Beliefs | https://www.youtube.com/watch?v=MTVpRn8nCP4 |
+| 003 | Why Saturation Doesn't Matter | https://www.youtube.com/watch?v=aIflIQMacV4 |
+| 004 | AI automation is just like any other business | https://www.youtube.com/watch?v=On_DVAjnkRY |
+| 005 | This piece of information changed my perspective on hiring and business as a whole. | https://www.youtube.com/watch?v=keJniazAhQY |
+| 006 | How I break down business tasks | https://www.youtube.com/watch?v=oKA-7pjkCuE |
+| 007 | Tracking daily progress has been one of the easiest and highest ROI additions I've made. | https://www.youtube.com/watch?v=FRh_8qv8850 |
+| 008 | 1on1s with employees should be simple and productive 📞 | https://www.youtube.com/watch?v=EzG5lBwXKIM |
+| 009 | Hiring full-time employees vs. contractors for your agency 👨‍💻 | https://www.youtube.com/watch?v=BFMkSvzkjFg |
+| 010 | Don't default to hiring in your business ❌ | https://www.youtube.com/watch?v=kR5iNc2wiy8 |
+| 011 | Why I like B2B tech as a target niche for automation agencies 💻 | https://www.youtube.com/watch?v=6Q1KopZ4WTk |
+| 012 | One of the things I look for when picking a niche 📝 | https://www.youtube.com/watch?v=tBQRJBKHwKc |
+| 013 | Why hiring in a business should increase your profit ⬆️ | https://www.youtube.com/watch?v=sCj0UajQ86M |
+| 014 | Why The Theory of Constraints is so important in business 📈 | https://www.youtube.com/watch?v=XhRJiAG4s5U |
+| 015 | How I run one of my businesses 📊 | https://www.youtube.com/watch?v=N-CYWceoXUI |
+| 016 | How I pitch different sized companies 📞 | https://www.youtube.com/watch?v=bz7EnmzYEAM |
+| 017 | How my content agency differs from a traditional agency 🤝 | https://www.youtube.com/watch?v=4TY92yLmhN4 |
+| 018 | Explaining buyer awareness 🧐 | https://www.youtube.com/watch?v=nmal1JTOrWI |
+| 019 | You don't have to be a genius to make money online ❌ | https://www.youtube.com/watch?v=OWxvKcNahJE |
+
+## @nicksaraevdaily long-form
+
+| # | Title | Link |
+|---|---|---|
+| 001 | Buy a Business or Build One? Learn This First | https://www.youtube.com/watch?v=3J74IMT0KWU |
+| 002 | Why AI Handyman Businesses Are the Future | https://www.youtube.com/watch?v=iwCFz8BEdn4 |
+| 003 | Is AI Automation Already Saturated? | https://www.youtube.com/watch?v=7DHMw_41wso |
+| 004 | The Highest-Ticket Service an AI Builder Can Sell Right Now | https://www.youtube.com/watch?v=hAWDgNYIw2s |
+| 005 | The One Skill That Makes You AI-Proof in 2026 | https://www.youtube.com/watch?v=caPkfFTq-Og |
+| 006 | You're the AI Guy at Work, Now Do This | https://www.youtube.com/watch?v=CtzWDuDvNt8 |
+| 007 | How to Write a Cold DM People Have to Open | https://www.youtube.com/watch?v=nbsPvtV5n-M |
+| 008 | Why Your AI Copy Still Sounds Like AI | https://www.youtube.com/watch?v=2dPVabDEj0I |
+| 009 | Why Overthinkers Stay Broke | https://www.youtube.com/watch?v=kD4Re_fGfrk |
+| 010 | Should You Work for Free to Land Client #1? | https://www.youtube.com/watch?v=XKfRWZn-Jvk |
+| 011 | The Cold Email Opener That Makes Strangers Think They Know You | https://www.youtube.com/watch?v=rIaXVZ7P6_Y |
+| 012 | why i only use one claude chat now | https://www.youtube.com/watch?v=MqnH-qWGUAQ |
+| 013 | don't sell ai to local businesses, do this instead | https://www.youtube.com/watch?v=AkPoaGPMqgk |
+| 014 | is apify dead for lead gen in 2026? | https://www.youtube.com/watch?v=Qu-QAJY8kFE |
+| 015 | how to go from doing nothing to $20k/month | https://www.youtube.com/watch?v=gUG1cGLSD9c |
+| 016 | how to caveman your way to $10k/month | https://www.youtube.com/watch?v=65h6V7eg2wU |
+| 017 | the best ai automation to sell first (5-10x more money) | https://www.youtube.com/watch?v=ZLDYIDTYn3k |
+| 018 | you must offer a guarantee to get client #1 | https://www.youtube.com/watch?v=w2oTzvzvkA8 |
+| 019 | how i'd make $1m by 25 as a video editor | https://www.youtube.com/watch?v=B-k15KSVVTQ |
+| 020 | how to use your commute with ai in 2026 | https://www.youtube.com/watch?v=YWC3_iEMor8 |
+| 021 | what to do while claude works for 30 mins | https://www.youtube.com/watch?v=p3CFLT1G9aI |
+| 022 | broke beginner? do this before an ai agency | https://www.youtube.com/watch?v=2LkWN7TVX_4 |
+| 023 | how to stand out on upwork in 2026 | https://www.youtube.com/watch?v=hCSjAU4cMxc |
+| 024 | how i'd land ai consulting deals with youtube in 2026 | https://www.youtube.com/watch?v=Qwd5gb2GAio |
+| 025 | ai second brains are overhyped | https://www.youtube.com/watch?v=4HCE7kEdv64 |
+| 026 | agi is coming. should you still start a business? | https://www.youtube.com/watch?v=LmlLEdXvyiI |
+| 027 | how to charge more when ai apps are cheaper | https://www.youtube.com/watch?v=-GKICdrNFRQ |
+| 028 | the cold email i'd send in 2026 (full template) | https://www.youtube.com/watch?v=4GP6VD1PkFI |
+| 029 | is gohighlevel still worth it in 2026? | https://www.youtube.com/watch?v=K44X4P47W4U |
+| 030 | don't charge $1,000/m (charge $945) | https://www.youtube.com/watch?v=s47CYnbimaI |
+| 031 | 11 interested leads, 0 calls: what now? | https://www.youtube.com/watch?v=_99dMmsgaQ8 |
+| 032 | how to turn positive replies into booked calls | https://www.youtube.com/watch?v=ko67lPxd3fA |
+| 033 | do not believe in burnout | https://www.youtube.com/watch?v=MGekasB6bL4 |
+| 034 | how to write a proposal that closes in 2026 | https://www.youtube.com/watch?v=KUi9vJwYbKw |
+| 035 | how i'd book 20 meetings in 60 days with cold email | https://www.youtube.com/watch?v=iI0JKObjq1U |
+| 036 | how speed to lead took a client from $3M to $9M/m | https://www.youtube.com/watch?v=qR-w5wNtcwg |
+| 037 | i made up my pricing (and you should too) | https://www.youtube.com/watch?v=l6ZKw_bpSsY |
+| 038 | best tools to find e-commerce leads in 2026 | https://www.youtube.com/watch?v=w9gU-OqPaac |
+| 039 | follow up every day for a year | https://www.youtube.com/watch?v=1a3Qvm_uatg |
+| 040 | how many mailboxes per domain in 2026? | https://www.youtube.com/watch?v=7bwj0Gh6LJk |
+| 041 | how to sell claude cowork setups in 2026 | https://www.youtube.com/watch?v=XFDPK4qx1-A |
+| 042 | how much it really costs to start an ai agency in 2026 | https://www.youtube.com/watch?v=C9w8B7unEwA |
+| 043 | how to presell a saas with no audience | https://www.youtube.com/watch?v=cIdtwfb86II |
+| 044 | i closed strangers on the street for $500/yr | https://www.youtube.com/watch?v=jykeiP9xNNs |
+| 045 | call your leads in 10 seconds | https://www.youtube.com/watch?v=_KumygjKZQA |
+| 046 | how i'd hit $10k/m from scratch in 15 days | https://www.youtube.com/watch?v=1X6VLjDmRuc |
+| 047 | cold email in europe gets 4-5x more replies | https://www.youtube.com/watch?v=Rfg9rqu7AMc |
+| 048 | 99% of people quit 2 weeks too early | https://www.youtube.com/watch?v=6WDiVTVU1tk |
+| 049 | don't quit your job for an ai agency (do this) | https://www.youtube.com/watch?v=SzKd01r0ikI |
+| 050 | should you use a fake name for cold email? | https://www.youtube.com/watch?v=wNZvHUBOB28 |
+| 051 | what's a good cold email reply rate in 2026? | https://www.youtube.com/watch?v=83jFua9dfOg |
+| 052 | the best offer to pitch youtubers in 2026 | https://www.youtube.com/watch?v=TTwen5COAv8 |
+| 053 | how to sell AI ad services in 2026 (copy what wins) | https://www.youtube.com/watch?v=euUNlUbgIQ0 |
+| 054 | why i'd hide my business on a resume | https://www.youtube.com/watch?v=Y-j-9q1UnRI |
+| 055 | how to land your first US client (from anywhere) | https://www.youtube.com/watch?v=UsmAlfwrE1M |
+| 056 | i got 1,000 death threats over one post | https://www.youtube.com/watch?v=BbbXr8fCC3Q |
+| 057 | don't automate outreach yet (do this first) | https://www.youtube.com/watch?v=n0RyXEhJmXA |
+| 058 | how to get your first 1,000 users in 2026 | https://www.youtube.com/watch?v=hwHIs9IoUus |
+| 059 | my offer formula: roi x proof / friction | https://www.youtube.com/watch?v=59WmnBsbV1o |
+| 060 | how to charge coaches $10k/month for ai content | https://www.youtube.com/watch?v=fbeVzMaMOuM |
+| 061 | how to hit $10K/m in 6 months (the math) | https://www.youtube.com/watch?v=-RlrPA83zyE |
+| 062 | is n8n still worth learning in 2026? | https://www.youtube.com/watch?v=hnTovdbQVHQ |
+| 063 | i got 12 million views on X (by accident) | https://www.youtube.com/watch?v=S4gMl_WCVWY |
+| 064 | best lead source in 2026 (it's not Apollo) | https://www.youtube.com/watch?v=6jDlHBcXaW0 |
+| 065 | no niche is too saturated (under $15k/m) | https://www.youtube.com/watch?v=WK9Wzzs7qec |
+| 066 | why "saturated" niches don't matter under $10k/m | https://www.youtube.com/watch?v=GpNkeNh_PrE |
+| 067 | 3 AI services with more demand than supply (2026) | https://www.youtube.com/watch?v=SP7bXI2xfpU |
+| 068 | don't sell AI audits in 2026 | https://www.youtube.com/watch?v=sAB_6uDJovg |
+| 069 | How to pick AI automation services to sell. | https://www.youtube.com/watch?v=HpmWicbWHGI |
+| 070 | How to onboard a client for AI automation in 2027 | https://www.youtube.com/watch?v=UJQvedzMBcU |
+| 071 | no, you don't need a unique offer. just do what works. | https://www.youtube.com/watch?v=AP3KGK7YhBM |
+| 072 | why you should keep signing clients (even if you're full) | https://www.youtube.com/watch?v=W0Clpxi2VLU |
+| 073 | how to charge more for your agency | https://www.youtube.com/watch?v=j6XB-aU4AWU |
+| 074 | the simplest way to get a $5k/mo retainer | https://www.youtube.com/watch?v=032BM_0uWI8 |
+| 075 | can a cold email agency scale to $70k/m? | https://www.youtube.com/watch?v=v6mA61G8peM |
