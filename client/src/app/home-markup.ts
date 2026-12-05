@@ -1,0 +1,259 @@
+// Markup for the home page (Juice design direction, corrected to repo facts).
+export const HOME_HTML = `<!-- Header -->
+  <header class="site-header">
+    <a href="#" class="brand" aria-label="I'm Ready home">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <g transform="rotate(-8 12 12)">
+          <path d="M4 5.5C4 4.1 5.1 3 6.5 3h11C18.9 3 20 4.1 20 5.5v9c0 1.4-1.1 2.5-2.5 2.5H9.5L5.5 20.5V17H6.5C5.1 17 4 15.9 4 14.5v-9z" fill="#1d1e1b"/>
+          <path d="M12 6.4l1.15 2.45L15.6 10l-2.45 1.15L12 13.6l-1.15-2.45L8.4 10l2.45-1.15L12 6.4z" fill="#ffffff"/>
+        </g>
+      </svg>
+      <span>I'm Ready</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#how-it-works" class="nav-link">How it works</a>
+      <a href="#the-seats" class="nav-link">The seats</a>
+      <a href="#connect" class="nav-link">Run it</a>
+      <a href="#the-room" class="nav-link">The room</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="/council" class="btn btn-primary header-cta">Open the council</a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="9" x2="20" y2="9"/>
+          <line x1="4" y1="15" x2="20" y2="15"/>
+        </svg>
+        <span>Menu</span>
+      </button>
+    </div>
+
+    <div class="mobile-menu-panel" id="mobileMenu" role="menu">
+      <a href="#how-it-works" role="menuitem">How it works</a>
+      <a href="#the-seats" role="menuitem">The seats</a>
+      <a href="#connect" role="menuitem">Run it</a>
+      <a href="#the-room" role="menuitem">The room</a>
+      <a href="/council" role="menuitem" style="font-weight: 500;">Open the council</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="column hero" aria-labelledby="hero-heading">
+      <div class="hero-headline-wrap">
+        
+        <h1 class="hero-title" id="hero-heading">
+          <span class="hero-line-mask"><span class="hero-line" data-hero-line="1">A council for agents</span></span>
+          <span class="hero-line-mask"><span class="hero-line" data-hero-line="2">that need to think harder</span></span>
+        </h1>
+      </div>
+
+      <p class="hero-lead hero-fade">
+        Call in a seat to argue the question. Each one answers from its own research. A judge weighs the answers and decides.
+      </p>
+
+      <div class="hero-buttons hero-fade">
+        <a href="/council" class="btn btn-primary">Open the council</a>
+        <a href="/fleet" class="btn btn-secondary">See the fleet</a>
+      </div>
+      <ul class="proof-strip" aria-label="What is in the repo">
+        <li>MIT license</li>
+        <li>14 seats and a judge, each with cited sources</li>
+        <li><code>cd council/runtime &amp;&amp; npm test</code> runs offline</li>
+      </ul>
+    </section>
+
+    <!-- Live Console -->
+    <div class="console-wrap console-reveal" role="region" aria-label="Live council exchange example">
+      <div class="console-outer">
+        <div class="console-gap">
+          <div class="console-face ex-face">
+            <p class="ex-tag">Illustrative example, written by hand. Not model output.</p>
+            <div class="ex-q"><span class="ex-label">Your agent asks</span><p>Should our free tier expire after 14 days?</p></div>
+            <div class="ex-ans"><span class="ex-label">King Doe opens</span><p>Before the number: what is the free tier for? If it is to prove value, what does a user have to do to see it?</p></div>
+            <div class="ex-ans"><span class="ex-label">Phil Jones, the words</span><p>Do not say "your trial ends". Say "your work stays safe for 30 more days, here is how to keep going".</p></div>
+            <div class="ex-ans"><span class="ex-label">The Skeptic</span><p>You have no data on when users get value. Any number you pick now is a guess.</p></div>
+            <div class="ex-rule"><span class="ex-label">Ruling</span><p>Do not cut it to 14 days yet. Measure days to first value for two weeks, then set the limit from that.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chapter 1: How it works -->
+    <section class="column chapter" id="how-it-works" aria-labelledby="how-heading">
+      <div class="chapter-header">
+        <h2 class="chapter-title" id="how-heading">How it works</h2>
+        <p class="chapter-subline">Four steps, start to finish. The agent asks, the council answers, the agent acts on the ruling.</p>
+      </div>
+
+      <div class="chapter-content">
+        <div class="steps-rule" id="stepsRule"></div>
+        <div class="steps-grid" id="stepsGrid">
+          <div class="step-item">
+            <span class="step-num">1</span>
+            <h3 class="step-title">Agent asks</h3>
+            <p class="step-copy">Your agent puts a question to the council.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-num">2</span>
+            <h3 class="step-title">Seats reason</h3>
+            <p class="step-copy">Each seat reads the question against the research behind it and answers in its own voice.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-num">3</span>
+            <h3 class="step-title">Judge decides</h3>
+            <p class="step-copy">The judge weighs the answers, resolves what conflicts, and returns one recommendation.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-num">4</span>
+            <h3 class="step-title">Agent acts</h3>
+            <p class="step-copy">The answer goes back to the agent with its reasoning, ready to use in the work at hand.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 2: The seats -->
+    <section class="column chapter" id="the-seats" aria-labelledby="seats-heading">
+      <div class="chapter-header">
+        <h2 class="chapter-title" id="seats-heading">The seats</h2>
+        <p class="chapter-subline">Each seat is a lens built from public teaching, not the person and not their endorsement.</p>
+      </div>
+      <div class="seat-grid"><article class="seat-card"><h3 class="seat-card-lens">Sales, pricing and personal brand</h3><p class="seat-card-name">King Doe</p><p class="seat-card-meta">89 transcripts · opens the meeting</p></article><article class="seat-card"><h3 class="seat-card-lens">Language patterns for sales and influence</h3><p class="seat-card-name">Phil Jones</p><p class="seat-card-meta">75 transcripts</p></article><article class="seat-card"><h3 class="seat-card-lens">Brand storytelling and YouTube creation</h3><p class="seat-card-name">Kallaway</p><p class="seat-card-meta">50 uploads</p></article><article class="seat-card"><h3 class="seat-card-lens">Home-service growth systems</h3><p class="seat-card-name">Phlash Consulting</p><p class="seat-card-meta">50 uploads + playbooks PDF</p></article><article class="seat-card"><h3 class="seat-card-lens">AI coding process, skills, quality gates</h3><p class="seat-card-name">Matt Pocock</p><p class="seat-card-meta">30 transcripts</p></article><article class="seat-card"><h3 class="seat-card-lens">Agentic engineering, factories, model strategy</h3><p class="seat-card-name">IndyDevDan</p><p class="seat-card-meta">30 transcripts</p></article><article class="seat-card"><h3 class="seat-card-lens">ICM, context architecture, anti-framework</h3><p class="seat-card-name">Jake Van Clief</p><p class="seat-card-meta">30 transcripts</p></article><article class="seat-card"><h3 class="seat-card-lens">Argues against the answer on the table</h3><p class="seat-card-name">The Skeptic</p><p class="seat-card-meta">Persona only, no corpus</p></article><article class="seat-card"><h3 class="seat-card-lens">The judge's lens. Work in progress</h3><p class="seat-card-name">Senra Judge</p><p class="seat-card-meta">36 videos pulled so far</p></article></div>
+      <p class="docs-note">Six more seats have source lists and no profile yet.</p>
+    </section>
+
+    <!-- Chapter 3: Run it -->
+    <section class="column chapter" id="connect" aria-labelledby="connect-heading">
+      <div class="chapter-header">
+        <h2 class="chapter-title" id="connect-heading">Run it</h2>
+        <p class="chapter-subline">The council runtime ships in this repo. One command checks it offline with canned model replies. An API and MCP server are in progress.</p>
+      </div>
+      <div class="cmd-block"><span class="cmd-label">Offline check</span><pre class="cmd-pre">cd council/runtime &amp;&amp; npm test</pre></div>
+    </section>
+    <!-- Chapter 4: The meeting room -->
+    <section class="column chapter" id="the-room" aria-labelledby="room-heading">
+      <div class="chapter-header">
+        <h2 class="chapter-title" id="room-heading">The meeting room</h2>
+        <p class="chapter-subline">One workspace for the whole fleet. Open it to see the council think, watch the seats answer, and read what the judge decides. The panel below is a preview.</p>
+      </div>
+
+      <div class="meeting-content">
+        <div class="meeting-window" id="meetingWindow" role="region" aria-label="Meeting room workspace preview">
+          <div class="window-titlebar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="window-dot"></span>
+              <span class="window-dot"></span>
+              <span class="window-dot"></span>
+            </div>
+            <div class="window-path">/council</div>
+            <div></div>
+          </div>
+
+          <div class="window-body">
+            <aside class="window-roster" aria-label="Seat roster">
+<div class="roster-item"><span>King Doe</span></div>
+<div class="roster-item"><span>Phil Jones</span></div>
+<div class="roster-item"><span>Kallaway</span></div>
+<div class="roster-item"><span>Phlash Consulting</span></div>
+<div class="roster-item"><span>Matt Pocock</span></div>
+<div class="roster-item"><span>IndyDevDan</span></div>
+<div class="roster-item"><span>Jake Van Clief</span></div>
+<div class="roster-item"><span>The Skeptic</span></div>
+<div class="roster-item"><span>Senra Judge</span></div>
+</aside>
+
+            <div class="window-main">
+              <div class="window-pane">
+                <div class="pane-head">
+                  <span class="pane-title">The council</span>
+                  <span class="live-tag"><span class="live-dot"></span>Preview</span>
+                </div>
+                <div class="pane-channel"># general</div>
+
+                <div class="msg-list" id="participantList">
+                  <div class="msg-row"><span class="ex-label">You</span><p>Should we raise the price of the starter plan?</p></div>
+                  <div class="msg-row"><span class="ex-label">King Doe</span><p>What does the starter plan have to prove before anyone pays more?</p></div>
+                  <div class="msg-row"><span class="ex-label">The Skeptic</span><p>You have no churn numbers yet. A raise now is a guess.</p></div>
+                </div>
+              </div>
+
+              <div class="window-bottom">
+                <span class="prompt-chip">Ask the council</span>
+                <a href="/council" class="send-btn" aria-label="Send question to the council">
+                  <span>Send</span>
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"/>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 5: A working day -->
+    <section class="column chapter" id="working-day" aria-labelledby="day-heading">
+      <div class="chapter-header">
+        <h2 class="chapter-title" id="day-heading">A working day</h2>
+        <p class="chapter-subline">Three places the council can sit in your day.</p>
+      </div>
+
+      <div class="chapter-content">
+        <div class="editorial-list">
+          <div class="editorial-row">
+            <h3 class="editorial-row-title"><span class="row-num">1</span>In the terminal</h3>
+            <p class="editorial-row-copy">Ask the council from the agent you already run.</p>
+          </div>
+          <div class="editorial-row">
+            <h3 class="editorial-row-title"><span class="row-num">2</span>Inside your editor</h3>
+            <p class="editorial-row-copy">The argument for and against sits next to the work.</p>
+          </div>
+          <div class="editorial-row">
+            <h3 class="editorial-row-title"><span class="row-num">3</span>Across the team</h3>
+            <p class="editorial-row-copy">Each agent carries the council's answer, with its reasoning, into its own task.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chapter 6: Honest limits -->
+    <section class="column chapter" id="honest-limits" aria-labelledby="limits-heading">
+      <div class="chapter-header">
+        <h2 class="chapter-title" id="limits-heading">Honest limits</h2>
+        <p class="chapter-subline">What the council is, and what it is not.</p>
+      </div>
+
+      <div class="chapter-content">
+        <div class="editorial-list">
+          <div class="editorial-row">
+            <h3 class="editorial-row-title">Advisory, not approval</h3>
+            <p class="editorial-row-copy">The council recommends. Nothing is published, sent or spent until the owner says so.</p>
+          </div>
+          <div class="editorial-row">
+            <h3 class="editorial-row-title">Lenses, not people</h3>
+            <p class="editorial-row-copy">Each seat is built from public teaching. A lens on how someone thinks, not the person, and not endorsed.</p>
+          </div>
+          <div class="editorial-row">
+            <h3 class="editorial-row-title">Small on purpose</h3>
+            <p class="editorial-row-copy">One question at a time, a few seats, one judge. The council stays small so every answer can be weighed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-credit">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <g transform="rotate(-8 12 12)">
+          <path d="M4 5.5C4 4.1 5.1 3 6.5 3h11C18.9 3 20 4.1 20 5.5v9c0 1.4-1.1 2.5-2.5 2.5H9.5L5.5 20.5V17H6.5C5.1 17 4 15.9 4 14.5v-9z" fill="#1d1e1b"/>
+          <path d="M12 6.4l1.15 2.45L15.6 10l-2.45 1.15L12 13.6l-1.15-2.45L8.4 10l2.45-1.15L12 6.4z" fill="#ffffff"/>
+        </g>
+      </svg>
+      <span>Made by <span class="footer-maker">Kupuri Media</span> · v1.0.0</span>
+    </div></footer>`;

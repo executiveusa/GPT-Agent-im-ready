@@ -1,33 +1,32 @@
 'use client';
 
-import { Navbar } from '@/components/navbar';
-import { HeroIntro } from '@/components/hero-intro';
-import { ScrollReveal } from '@/components/scroll-reveal';
-import { ViewingRoomSection } from '@/components/viewing-room-section';
-import { AboutSection } from '@/components/about-section';
+import { useEffect, useRef } from 'react';
+import { Inter, Newsreader } from 'next/font/google';
+import { HOME_HTML } from './home-markup';
+import { initHomeMotion } from './home-motion';
+import './home.css';
+
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
+const newsreader = Newsreader({
+  subsets: ['latin'],
+  adjustFontFallback: false,
+  variable: '--font-newsreader',
+  style: ['normal', 'italic'],
+  display: 'swap',
+});
 
 export default function HomePage() {
-  return (
-    <>
-      <Navbar />
-      <main>
-        <HeroIntro />
-        <ScrollReveal />
-        <ViewingRoomSection />
-        <AboutSection />
+  const ref = useRef<HTMLDivElement>(null);
 
-        {/* Footer */}
-        <footer className="py-12 px-6 border-t border-violet-900/15">
-          <div className="max-w-4xl mx-auto flex items-center justify-between">
-            <p className="text-xs text-[#9b8fb8]/50 font-body">
-              Kupuri Media™ — LLM Council Method
-            </p>
-            <p className="text-xs text-[#9b8fb8]/50 font-mono">
-              v1.0.0
-            </p>
-          </div>
-        </footer>
-      </main>
-    </>
+  useEffect(() => {
+    if (ref.current) initHomeMotion(ref.current);
+  }, []);
+
+  return (
+    <div
+      ref={ref}
+      className={`ir-home ${inter.variable} ${newsreader.variable}`}
+      dangerouslySetInnerHTML={{ __html: HOME_HTML }}
+    />
   );
 }
