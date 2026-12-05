@@ -181,6 +181,19 @@
    "repo_files": [
     "SOURCES.md"
    ]
+  },
+  {
+   "seat_id": "phil-jones",
+   "display_name": "Phil Jones (Exactly What to Say)",
+   "handle": "@exactlywhattosay",
+   "coverage": "75 sources, profile + exact-phrases wiki",
+   "drive_files": {},
+   "repo_dir": "council/phil-jones/",
+   "repo_files": [
+    "SOURCES.md",
+    "PROFILE.md",
+    "PHRASES.md"
+   ]
   }
  ]
 }
