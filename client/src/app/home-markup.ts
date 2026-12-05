@@ -135,7 +135,7 @@ export const HOME_HTML = `<!-- Header -->
     <section class="column chapter" id="the-room" aria-labelledby="room-heading">
       <div class="chapter-header">
         <h2 class="chapter-title" id="room-heading">The meeting room</h2>
-        <p class="chapter-subline">One workspace for the whole fleet. Open it to see the council think, watch the seats answer, and read what the judge decides. The panel above is a preview.</p>
+        <p class="chapter-subline">One workspace for the whole fleet. Open it to see the council think, watch the seats answer, and read what the judge decides. The panel below is a preview.</p>
       </div>
 
       <div class="meeting-content">
@@ -152,56 +152,16 @@ export const HOME_HTML = `<!-- Header -->
 
           <div class="window-body">
             <aside class="window-roster" aria-label="Seat roster">
-              <div class="roster-item">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <g transform="rotate(-8 12 12)">
-                    <path d="M4 5.5C4 4.1 5.1 3 6.5 3h11C18.9 3 20 4.1 20 5.5v9c0 1.4-1.1 2.5-2.5 2.5H9.5L5.5 20.5V17H6.5C5.1 17 4 15.9 4 14.5v-9z" fill="#1d1e1b"/>
-                    <path d="M12 6.4l1.15 2.45L15.6 10l-2.45 1.15L12 13.6l-1.15-2.45L8.4 10l2.45-1.15L12 6.4z" fill="#ffffff"/>
-                  </g>
-                </svg>
-                <span>Council</span>
-              </div>
-              <div class="roster-item">
-                <svg viewBox="0 0 24 24" fill="#1d1e1b" aria-hidden="true">
-                  <rect x="3" y="3" width="8" height="8" rx="2"/>
-                  <rect x="13" y="3" width="8" height="8" rx="2"/>
-                  <rect x="3" y="13" width="8" height="8" rx="2"/>
-                  <rect x="13" y="13" width="8" height="8" rx="2"/>
-                </svg>
-                <span>Phil Jones</span>
-              </div>
-              <div class="roster-item">
-                <svg viewBox="0 0 24 24" fill="#1d1e1b" aria-hidden="true">
-                  <rect x="3" y="4" width="18" height="3.5" rx="1.5"/>
-                  <rect x="3" y="10.25" width="13.5" height="3.5" rx="1.5"/>
-                  <rect x="3" y="16.5" width="9" height="3.5" rx="1.5"/>
-                </svg>
-                <span>Hormozi</span>
-              </div>
-              <div class="roster-item">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M4 5.5C4 4.1 5.1 3 6.5 3h11C18.9 3 20 4.1 20 5.5v9c0 1.4-1.1 2.5-2.5 2.5H9.5L5.5 20.5V17H6.5C5.1 17 4 15.9 4 14.5v-9z" fill="#1d1e1b"/>
-                  <path d="M9.8 8.3a2.2 2.2 0 0 1 4.2.9c0 1.2-1.5 1.6-1.9 2.3-.1.2-.1.4-.1.7" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
-                  <circle cx="12" cy="14.6" r="1" fill="#ffffff"/>
-                </svg>
-                <span>Seth Godin</span>
-              </div>
-              <div class="roster-item">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M9 18h6M10 21h4M12 3a6.5 6.5 0 0 0-4 11.6c.7.6 1 1.4 1 2.4h6c0-1 .3-1.8 1-2.4A6.5 6.5 0 0 0 12 3z" fill="#1d1e1b" stroke="#1d1e1b" stroke-width="1.2"/>
-                  <path d="M10.2 10.5c0-1 .8-1.8 1.8-1.8s1.8.8 1.8 1.8c0 1-.8 1.5-1.8 2.2v1.8" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
-                </svg>
-                <span>Pocock</span>
-              </div>
-              <div class="roster-item">
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  <path d="M4 5.5C4 4.1 5.1 3 6.5 3h11C18.9 3 20 4.1 20 5.5v9c0 1.4-1.1 2.5-2.5 2.5H9.5L5.5 20.5V17H6.5C5.1 17 4 15.9 4 14.5v-9z" fill="#9a9a96"/>
-                  <path d="M9.8 8.3a2.2 2.2 0 0 1 4.2.9c0 1.2-1.5 1.6-1.9 2.3-.1.2-.1.4-.1.7" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
-                  <circle cx="12" cy="14.6" r="1" fill="#ffffff"/>
-                </svg>
-                <span>Skeptic</span>
-              </div>
-            </aside>
+<div class="roster-item"><span>King Doe</span></div>
+<div class="roster-item"><span>Phil Jones</span></div>
+<div class="roster-item"><span>Kallaway</span></div>
+<div class="roster-item"><span>Phlash Consulting</span></div>
+<div class="roster-item"><span>Matt Pocock</span></div>
+<div class="roster-item"><span>IndyDevDan</span></div>
+<div class="roster-item"><span>Jake Van Clief</span></div>
+<div class="roster-item"><span>The Skeptic</span></div>
+<div class="roster-item"><span>Senra Judge</span></div>
+</aside>
 
             <div class="window-main">
               <div class="window-pane">
@@ -211,48 +171,10 @@ export const HOME_HTML = `<!-- Header -->
                 </div>
                 <div class="pane-channel"># general</div>
 
-                <div class="participant-list" id="participantList">
-                  <div class="participant-row">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <g transform="rotate(-8 12 12)">
-                        <path d="M4 5.5C4 4.1 5.1 3 6.5 3h11C18.9 3 20 4.1 20 5.5v9c0 1.4-1.1 2.5-2.5 2.5H9.5L5.5 20.5V17H6.5C5.1 17 4 15.9 4 14.5v-9z" fill="#1d1e1b"/>
-                        <path d="M12 6.4l1.15 2.45L15.6 10l-2.45 1.15L12 13.6l-1.15-2.45L8.4 10l2.45-1.15L12 6.4z" fill="#ffffff"/>
-                      </g>
-                    </svg>
-                    <span>Council</span>
-                  </div>
-                  <div class="participant-row">
-                    <svg viewBox="0 0 24 24" fill="#1d1e1b" aria-hidden="true">
-                      <rect x="3" y="3" width="8" height="8" rx="2"/>
-                      <rect x="13" y="3" width="8" height="8" rx="2"/>
-                      <rect x="3" y="13" width="8" height="8" rx="2"/>
-                      <rect x="13" y="13" width="8" height="8" rx="2"/>
-                    </svg>
-                    <span>Phil Jones</span>
-                  </div>
-                  <div class="participant-row">
-                    <svg viewBox="0 0 24 24" fill="#1d1e1b" aria-hidden="true">
-                      <rect x="3" y="4" width="18" height="3.5" rx="1.5"/>
-                      <rect x="3" y="10.25" width="13.5" height="3.5" rx="1.5"/>
-                      <rect x="3" y="16.5" width="9" height="3.5" rx="1.5"/>
-                    </svg>
-                    <span>Alex Hormozi</span>
-                  </div>
-                  <div class="participant-row">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M4 5.5C4 4.1 5.1 3 6.5 3h11C18.9 3 20 4.1 20 5.5v9c0 1.4-1.1 2.5-2.5 2.5H9.5L5.5 20.5V17H6.5C5.1 17 4 15.9 4 14.5v-9z" fill="#1d1e1b"/>
-                      <path d="M9.8 8.3a2.2 2.2 0 0 1 4.2.9c0 1.2-1.5 1.6-1.9 2.3-.1.2-.1.4-.1.7" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
-                      <circle cx="12" cy="14.6" r="1" fill="#ffffff"/>
-                    </svg>
-                    <span>Seth Godin</span>
-                  </div>
-                  <div class="participant-row">
-                    <svg viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M9 18h6M10 21h4M12 3a6.5 6.5 0 0 0-4 11.6c.7.6 1 1.4 1 2.4h6c0-1 .3-1.8 1-2.4A6.5 6.5 0 0 0 12 3z" fill="#1d1e1b" stroke="#1d1e1b" stroke-width="1.2"/>
-                      <path d="M10.2 10.5c0-1 .8-1.8 1.8-1.8s1.8.8 1.8 1.8c0 1-.8 1.5-1.8 2.2v1.8" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
-                    </svg>
-                    <span>Matt Pocock</span>
-                  </div>
+                <div class="msg-list" id="participantList">
+                  <div class="msg-row"><span class="ex-label">You</span><p>Should we raise the price of the starter plan?</p></div>
+                  <div class="msg-row"><span class="ex-label">King Doe</span><p>What does the starter plan have to prove before anyone pays more?</p></div>
+                  <div class="msg-row"><span class="ex-label">The Skeptic</span><p>You have no churn numbers yet. A raise now is a guess.</p></div>
                 </div>
               </div>
 
@@ -276,22 +198,22 @@ export const HOME_HTML = `<!-- Header -->
     <section class="column chapter" id="working-day" aria-labelledby="day-heading">
       <div class="chapter-header">
         <h2 class="chapter-title" id="day-heading">A working day</h2>
-        <p class="chapter-subline">Where the council fits in a normal day of work.</p>
+        <p class="chapter-subline">Three places the council can sit in your day.</p>
       </div>
 
       <div class="chapter-content">
         <div class="editorial-list">
           <div class="editorial-row">
-            <h3 class="editorial-row-title">In the terminal</h3>
-            <p class="editorial-row-copy">Put a question to the council from the agent you already run.</p>
+            <h3 class="editorial-row-title"><span class="row-num">1</span>In the terminal</h3>
+            <p class="editorial-row-copy">Ask the council from the agent you already run.</p>
           </div>
           <div class="editorial-row">
-            <h3 class="editorial-row-title">Inside your editor</h3>
-            <p class="editorial-row-copy">Seats answer from their own research, so the argument for and against sits next to the work.</p>
+            <h3 class="editorial-row-title"><span class="row-num">2</span>Inside your editor</h3>
+            <p class="editorial-row-copy">The argument for and against sits next to the work.</p>
           </div>
           <div class="editorial-row">
-            <h3 class="editorial-row-title">Across the team</h3>
-            <p class="editorial-row-copy">Agents on different seats carry the council's answers into the work, each with its reasoning.</p>
+            <h3 class="editorial-row-title"><span class="row-num">3</span>Across the team</h3>
+            <p class="editorial-row-copy">Each agent carries the council's answer, with its reasoning, into its own task.</p>
           </div>
         </div>
       </div>

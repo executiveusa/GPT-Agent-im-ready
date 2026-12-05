@@ -885,3 +885,13 @@
 .ir-home .hero-line-mask{overflow:visible}
 .ir-home .docs-note{text-align:center;font-size:13px;color:#8a8a84;margin-top:18px}
 @media (max-width:820px){.ir-home .seat-grid{grid-template-columns:1fr}.ir-home .ex-face{padding:20px 18px}}
+
+/* round 3 */
+.ir-home .console-outer{background:transparent;border:1px solid #d9d8d1;padding:0;aspect-ratio:auto;min-height:0;box-shadow:0 8px 30px rgba(29,30,27,.08)}
+.ir-home .console-gap{background:#fafaf8;padding:0;border-radius:13px}
+.ir-home .console-face{background:#fafaf8;border-radius:13px;padding:24px 32px 18px}
+.ir-home .ex-rule{margin-bottom:0}
+.ir-home .msg-list{display:flex;flex-direction:column;gap:12px;margin-top:14px}
+.ir-home .msg-row{border-top:1px solid #e6e5df;padding-top:10px;font-size:13px;line-height:1.45}
+.ir-home .msg-row p{margin:0;color:#1d1e1b}
+.ir-home .row-num{display:inline-block;width:22px;font-size:12px;color:#8a8a84;font-weight:400}
