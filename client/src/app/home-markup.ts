@@ -42,12 +42,7 @@ export const HOME_HTML = `<!-- Header -->
     <!-- Hero -->
     <section class="column hero" aria-labelledby="hero-heading">
       <div class="hero-headline-wrap">
-        <svg class="hero-mark" viewBox="0 0 24 24" aria-hidden="true">
-          <g transform="rotate(-8 12 12)">
-            <path d="M4 5.5C4 4.1 5.1 3 6.5 3h11C18.9 3 20 4.1 20 5.5v9c0 1.4-1.1 2.5-2.5 2.5H9.5L5.5 20.5V17H6.5C5.1 17 4 15.9 4 14.5v-9z" fill="#1d1e1b"/>
-            <path d="M12 6.4l1.15 2.45L15.6 10l-2.45 1.15L12 13.6l-1.15-2.45L8.4 10l2.45-1.15L12 6.4z" fill="#ffffff"/>
-          </g>
-        </svg>
+        
         <h1 class="hero-title" id="hero-heading">
           <span class="hero-line-mask"><span class="hero-line" data-hero-line="1">A council for agents</span></span>
           <span class="hero-line-mask"><span class="hero-line" data-hero-line="2">that need to think harder</span></span>
@@ -62,44 +57,24 @@ export const HOME_HTML = `<!-- Header -->
         <a href="/council" class="btn btn-primary">Open the council</a>
         <a href="/fleet" class="btn btn-secondary">See the fleet</a>
       </div>
+      <ul class="proof-strip" aria-label="What is in the repo">
+        <li>MIT license</li>
+        <li>14 seats and a judge, each with cited sources</li>
+        <li><code>cd council/runtime &amp;&amp; npm test</code> runs offline</li>
+      </ul>
     </section>
 
     <!-- Live Console -->
     <div class="console-wrap console-reveal" role="region" aria-label="Live council exchange example">
       <div class="console-outer">
         <div class="console-gap">
-          <div class="console-face">
-            <div class="console-side-left console-row-1-side">
-              TO
-              <span class="console-side-sub">COUNCIL</span>
-            </div>
-
-            <div class="console-row-1-main console-seq" data-seq="1">
-              <span class="chip">Example</span>
-              <span>A seat is working on it…</span>
-              <span class="console-thinking-dots">thinking</span>
-            </div>
-
-            <div class="console-row-2-main console-seq" data-seq="2">
-              · Should our free tier expire after 14 days?
-            </div>
-
-            <div class="console-side-right console-row-2-side">
-              FROM
-              <span class="console-side-sub">YOUR AGENT</span>
-            </div>
-
-            <div class="console-row-3-main console-seq" data-seq="3">
-              <span class="chip">2 seats</span>
-              <span class="status-thinking">
-                <svg class="ring-spin" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-                  <path d="M12 3a9 9 0 1 0 9 9"/>
-                </svg>
-                <span>Thinking</span>
-              </span>
-            </div>
-
-            
+          <div class="console-face ex-face">
+            <p class="ex-tag">Illustrative example, written by hand. Not model output.</p>
+            <div class="ex-q"><span class="ex-label">Your agent asks</span><p>Should our free tier expire after 14 days?</p></div>
+            <div class="ex-ans"><span class="ex-label">King Doe opens</span><p>Before the number: what is the free tier for? If it is to prove value, what does a user have to do to see it?</p></div>
+            <div class="ex-ans"><span class="ex-label">Phil Jones, the words</span><p>Do not say "your trial ends". Say "your work stays safe for 30 more days, here is how to keep going".</p></div>
+            <div class="ex-ans"><span class="ex-label">The Skeptic</span><p>You have no data on when users get value. Any number you pick now is a guess.</p></div>
+            <div class="ex-rule"><span class="ex-label">Ruling</span><p>Do not cut it to 14 days yet. Measure days to first value for two weeks, then set the limit from that.</p></div>
           </div>
         </div>
       </div>
@@ -143,141 +118,17 @@ export const HOME_HTML = `<!-- Header -->
     <section class="column chapter" id="the-seats" aria-labelledby="seats-heading">
       <div class="chapter-header">
         <h2 class="chapter-title" id="seats-heading">The seats</h2>
-        <p class="chapter-subline">Each seat is research-based, built from public teaching, and a lens rather than the person themselves. The judge rules after the seats have spoken.</p>
+        <p class="chapter-subline">Each seat is a lens built from public teaching, not the person and not their endorsement.</p>
       </div>
-
-      <div class="chapter-content">
-        <table class="seat-table" id="seatTable">
-          <tbody>
-            <tr class="seat-row">
-              <td class="seat-cell">
-                <div class="seat-identity">
-                  <span class="seat-emblem" aria-hidden="true">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="#1d1e1b">
-                      <rect x="3" y="3" width="8" height="8" rx="2"/>
-                      <rect x="13" y="3" width="8" height="8" rx="2"/>
-                      <rect x="3" y="13" width="8" height="8" rx="2"/>
-                      <rect x="13" y="13" width="8" height="8" rx="2"/>
-                    </svg>
-                  </span>
-                  <div>
-                    <span class="seat-name">Phil Jones</span>
-                    <span class="seat-role">Exact phrases, 75 sources</span>
-                  </div>
-                </div>
-              </td>
-            </tr>
-
-            <tr class="seat-row">
-              <td class="seat-cell">
-                <div class="seat-identity">
-                  <span class="seat-emblem" aria-hidden="true">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="#1d1e1b">
-                      <rect x="3" y="4" width="18" height="3.5" rx="1.5"/>
-                      <rect x="3" y="10.25" width="13.5" height="3.5" rx="1.5"/>
-                      <rect x="3" y="16.5" width="9" height="3.5" rx="1.5"/>
-                    </svg>
-                  </span>
-                  <div>
-                    <span class="seat-name">Alex Hormozi</span>
-                    <span class="seat-role">515 source titles</span>
-                  </div>
-                </div>
-              </td>
-            </tr>
-
-            <tr class="seat-row">
-              <td class="seat-cell">
-                <div class="seat-identity">
-                  <span class="seat-emblem" aria-hidden="true">
-                    <svg width="15" height="15" viewBox="0 0 24 24">
-                      <path d="M4 5.5C4 4.1 5.1 3 6.5 3h11C18.9 3 20 4.1 20 5.5v9c0 1.4-1.1 2.5-2.5 2.5H9.5L5.5 20.5V17H6.5C5.1 17 4 15.9 4 14.5v-9z" fill="#1d1e1b"/>
-                      <path d="M9.8 8.3a2.2 2.2 0 0 1 4.2.9c0 1.2-1.5 1.6-1.9 2.3-.1.2-.1.4-.1.7" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
-                      <circle cx="12" cy="14.6" r="1" fill="#ffffff"/>
-                    </svg>
-                  </span>
-                  <div>
-                    <span class="seat-name">Seth Godin</span>
-                    <span class="seat-role">20 books</span>
-                  </div>
-                </div>
-              </td>
-            </tr>
-
-            <tr class="seat-row">
-              <td class="seat-cell">
-                <div class="seat-identity">
-                  <span class="seat-emblem" aria-hidden="true">
-                    <svg width="15" height="15" viewBox="0 0 24 24">
-                      <path d="M9 18h6M10 21h4M12 3a6.5 6.5 0 0 0-4 11.6c.7.6 1 1.4 1 2.4h6c0-1 .3-1.8 1-2.4A6.5 6.5 0 0 0 12 3z" fill="#1d1e1b" stroke="#1d1e1b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-                      <path d="M10.2 10.5c0-1 .8-1.8 1.8-1.8s1.8.8 1.8 1.8c0 1-.8 1.5-1.8 2.2v1.8" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
-                    </svg>
-                  </span>
-                  <div>
-                    <span class="seat-name">Matt Pocock</span>
-                    <span class="seat-role">30 sources</span>
-                  </div>
-                </div>
-              </td>
-            </tr>
-
-            <tr class="seat-row">
-              <td class="seat-cell">
-                <div class="seat-identity">
-                  <span class="seat-emblem" aria-hidden="true">
-                    <svg width="15" height="15" viewBox="0 0 24 24">
-                      <path d="M4 5.5C4 4.1 5.1 3 6.5 3h11C18.9 3 20 4.1 20 5.5v9c0 1.4-1.1 2.5-2.5 2.5H9.5L5.5 20.5V17H6.5C5.1 17 4 15.9 4 14.5v-9z" fill="#9a9a96"/>
-                      <path d="M9.8 8.3a2.2 2.2 0 0 1 4.2.9c0 1.2-1.5 1.6-1.9 2.3-.1.2-.1.4-.1.7" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round"/>
-                      <circle cx="12" cy="14.6" r="1" fill="#ffffff"/>
-                    </svg>
-                  </span>
-                  <div>
-                    <span class="seat-name">The Skeptic</span>
-                    <span class="seat-role">Persona only, no corpus</span>
-                  </div>
-                </div>
-              </td>
-            </tr>
-
-            <tr class="seat-row">
-              <td class="seat-cell">
-                <div class="seat-identity">
-                  <span class="seat-emblem" aria-hidden="true">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#333333" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                      <line x1="12" y1="4" x2="12" y2="20"/>
-                      <line x1="8" y1="20" x2="16" y2="20"/>
-                      <line x1="5" y1="7" x2="19" y2="7"/>
-                      <path d="M5 7l-2.5 6h5L5 7z"/>
-                      <path d="M19 7l-2.5 6h5L19 7z"/>
-                    </svg>
-                  </span>
-                  <div>
-                    <span class="seat-name">Senra judge</span>
-                    <span class="seat-role">Weighs the answers and decides</span>
-                  </div>
-                </div>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+      <div class="seat-grid"><article class="seat-card"><h3 class="seat-card-lens">Sales, pricing and personal brand</h3><p class="seat-card-name">King Doe</p><p class="seat-card-meta">89 transcripts · opens the meeting</p></article><article class="seat-card"><h3 class="seat-card-lens">Language patterns for sales and influence</h3><p class="seat-card-name">Phil Jones</p><p class="seat-card-meta">75 transcripts</p></article><article class="seat-card"><h3 class="seat-card-lens">Brand storytelling and YouTube creation</h3><p class="seat-card-name">Kallaway</p><p class="seat-card-meta">50 uploads</p></article><article class="seat-card"><h3 class="seat-card-lens">Home-service growth systems</h3><p class="seat-card-name">Phlash Consulting</p><p class="seat-card-meta">50 uploads + playbooks PDF</p></article><article class="seat-card"><h3 class="seat-card-lens">AI coding process, skills, quality gates</h3><p class="seat-card-name">Matt Pocock</p><p class="seat-card-meta">30 transcripts</p></article><article class="seat-card"><h3 class="seat-card-lens">Agentic engineering, factories, model strategy</h3><p class="seat-card-name">IndyDevDan</p><p class="seat-card-meta">30 transcripts</p></article><article class="seat-card"><h3 class="seat-card-lens">ICM, context architecture, anti-framework</h3><p class="seat-card-name">Jake Van Clief</p><p class="seat-card-meta">30 transcripts</p></article><article class="seat-card"><h3 class="seat-card-lens">Argues against the answer on the table</h3><p class="seat-card-name">The Skeptic</p><p class="seat-card-meta">Persona only, no corpus</p></article><article class="seat-card"><h3 class="seat-card-lens">The judge's lens. Work in progress</h3><p class="seat-card-name">Senra Judge</p><p class="seat-card-meta">36 videos pulled so far</p></article></div>
+      <p class="docs-note">Six more seats have source lists and no profile yet.</p>
     </section>
 
     <!-- Chapter 3: Run it -->
     <section class="column chapter" id="connect" aria-labelledby="connect-heading">
       <div class="chapter-header">
         <h2 class="chapter-title" id="connect-heading">Run it</h2>
-        <p class="chapter-subline">The council runtime ships in this repo. It opens with a discovery round, takes blind first statements, runs a second round, and ends with a ruling from the chair.</p>
-      </div>
-      <div class="chapter-content">
-        <div class="code-stack">
-          <div class="code-card">
-            <span class="code-label">Offline check</span>
-            <pre class="code-pre">cd council/runtime
-npm test</pre>
-          </div>
-        </div>
-        <p class="docs-note">Tests use fake model responses. They call no model and spend nothing. An API, an MCP server and plugins for Claude and Codex are in progress and not part of this release.</p>
+        <p class="chapter-subline">The council runtime ships in this repo. <code>cd council/runtime &amp;&amp; npm test</code> checks it offline with fake model replies. An API and MCP server are in progress.</p>
       </div>
     </section>
     <!-- Chapter 4: The meeting room -->
