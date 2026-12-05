@@ -84,7 +84,7 @@ export const HOME_HTML = `<!-- Header -->
     <section class="column chapter" id="how-it-works" aria-labelledby="how-heading">
       <div class="chapter-header">
         <h2 class="chapter-title" id="how-heading">How it works</h2>
-        <p class="chapter-subline">Four steps, start to finish. The agent asks, the council answers, and the agent carries the decision with it.</p>
+        <p class="chapter-subline">Four steps, start to finish. The agent asks, the council answers, the agent acts on the ruling.</p>
       </div>
 
       <div class="chapter-content">
@@ -128,7 +128,7 @@ export const HOME_HTML = `<!-- Header -->
     <section class="column chapter" id="connect" aria-labelledby="connect-heading">
       <div class="chapter-header">
         <h2 class="chapter-title" id="connect-heading">Run it</h2>
-        <p class="chapter-subline">The council runtime ships in this repo. <code>cd council/runtime &amp;&amp; npm test</code> checks it offline with fake model replies. An API and MCP server are in progress.</p>
+        <p class="chapter-subline">The council runtime ships in this repo. <code>cd council/runtime &amp;&amp; npm test</code> checks it offline with canned model replies. An API and MCP server are in progress.</p>
       </div>
     </section>
     <!-- Chapter 4: The meeting room -->
@@ -234,7 +234,7 @@ export const HOME_HTML = `<!-- Header -->
           </div>
           <div class="editorial-row">
             <h3 class="editorial-row-title">Lenses, not people</h3>
-            <p class="editorial-row-copy">Each seat is built from public teaching. It is a lens on how someone thinks, not the person, and not endorsed by them.</p>
+            <p class="editorial-row-copy">Each seat is built from public teaching. A lens on how someone thinks, not the person, and not endorsed.</p>
           </div>
           <div class="editorial-row">
             <h3 class="editorial-row-title">Small on purpose</h3>

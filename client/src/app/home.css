@@ -895,3 +895,9 @@
 .ir-home .msg-row{border-top:1px solid #e6e5df;padding-top:10px;font-size:13px;line-height:1.45}
 .ir-home .msg-row p{margin:0;color:#1d1e1b}
 .ir-home .row-num{display:inline-block;width:22px;font-size:12px;color:#8a8a84;font-weight:400}
+
+/* round 4 */
+.ir-home .chapter-subline,.ir-home .editorial-row-copy{text-wrap:balance}
+.ir-home #connect{padding-bottom:0}
+.ir-home #the-room{margin-top:96px}
+.ir-home.js-anim .meeting-window,.ir-home.js-anim .step-item,.ir-home.js-anim .steps-rule,.ir-home.js-anim .participant-row,.ir-home.js-anim .console-reveal{opacity:1!important;transform:none!important}
