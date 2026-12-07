@@ -194,6 +194,22 @@
     "PROFILE.md",
     "PHRASES.md"
    ]
+  },
+  {
+   "seat_id": "brook",
+   "display_name": "Brook (High Ticket)",
+   "handle": "@BrookHiddink",
+   "coverage": "profile + 30 sources + video-index.json (transcripts in Drive, not in repo)",
+   "drive_files": {
+    "folder_id": "11IkHPILM_QDLxjnVMVF-_mdtSWouW0CF",
+    "transcripts": "transcripts/"
+   },
+   "repo_dir": "council/brook/",
+   "repo_files": [
+    "SOURCES.md",
+    "PROFILE.md",
+    "video-index.json"
+   ]
   }
  ]
 }

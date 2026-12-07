@@ -44,4 +44,4 @@ assert.match(redirected.stderr, /custom API endpoints are disabled/);
 const code = fs.readFileSync(cli, 'utf8');
 assert.match(code, /redirect: 'error'/);
 assert.match(code, /const apiEndpoint = 'https:\/\/openrouter\.ai\/api\/v1\/chat\/completions'/);
-console.log('public-package: OK (12 seats, paths, registry, offline CLI and endpoint refusal)');
+console.log('public-package: OK (13 seats, paths, registry, offline CLI and endpoint refusal)');

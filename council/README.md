@@ -25,6 +25,7 @@ that folder) maps every seat ID to its exact files in both places.
 - king-doe/ - King Doe (@thefutur (Chris Do) + one long-form interview). full reference set.
 - kallaway/ - Kallaway (@kallawaymarketing). profile + 50 sources + video-index.json.
 - phlash/ - Phlash Consulting (Philip Risher) (@phlashconsulting). profile + 50 sources + video-index.json.
+- brook/ - Brook (High Ticket) (@BrookHiddink). profile + 30 sources + video-index.json.
 - jake-van-clief/ - Jake Van Clief (@jevanclief). profile + 30 sources.
 - matt-pocock/ - Matt Pocock (@mattpocockuk). profile + 30 sources.
 - indydevdan/ - IndyDevDan (@indydevdan). profile + 30 sources.
