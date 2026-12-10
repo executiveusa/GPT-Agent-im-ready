@@ -253,7 +253,7 @@ function makePauliCouncil(deps) {
      generalized). The chair sees every statement plus the live tally and locks the section-3 ruling
      shape extended with the board record (statements, tally, scored recommendation). 'halt'
      escalates to the human, same as the debate. */
-  const BOARD_SEATS_MIN = 2, BOARD_SEATS_MAX = 13; // raised for the king-doe head seat (board opens with all 13 live seats)
+  const BOARD_SEATS_MIN = 2, BOARD_SEATS_MAX = 16; // raised for the king-doe head seat, then for the audit-gap seats (nick-saraev, phil-jones, charlie-morgan); board opens with all 15 live seats
 
   function isBoard(debate) { return debate && debate.mode === 'board'; }
 
@@ -389,3 +389,4 @@ function makePauliCouncil(deps) {
 }
 
 module.exports = { makePauliCouncil };
+

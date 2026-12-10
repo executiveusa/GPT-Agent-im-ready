@@ -116,13 +116,14 @@ async function callModel({ model, prompt }) {
   if (Object.keys(modelOverrides).length) {
     const applied = runner.applyModelOverrides(manifest, modelOverrides);
     if (!applied.ok) { console.error('model override refused:', JSON.stringify(applied)); process.exit(1); }
-    manifest.seats = applied.manifest.seats; manifest.chairModel = applied.manifest.chairModel;
+    manifest.seats = applied.manifest.seats; manifest.chairModel = applied.manifest.chairModel; manifest.criticModel = applied.manifest.criticModel;
   }
   console.log('BOARD LINEUP (seat -> model):');
   for (const s of manifest.seats) console.log('  ' + s.id + ' -> ' + s.model);
   console.log('  chair -> ' + manifest.chairModel);
   if (manifest.openerSeat) console.log('  opener -> ' + manifest.openerSeat + ' (head seat: discovery brief first, no position or vote)');
-  const est = runner.estimateBoard({ proposal, seats: manifest.seats, chairModel: manifest.chairModel, openerSeatId: manifest.openerSeat });
+  if (manifest.criticModel) console.log('  critic -> ' + manifest.criticModel + ' (antithesis after the argument round, before the chair rules; not a vote)');
+  const est = runner.estimateBoard({ proposal, seats: manifest.seats, chairModel: manifest.chairModel, openerSeatId: manifest.openerSeat, criticModel: manifest.criticModel });
   if (!est.ok) { console.error('estimate refused:', JSON.stringify(est)); process.exit(1); }
   console.log('ESTIMATE (approve this before anything runs):');
   console.log(JSON.stringify(est.estimate, null, 2));
@@ -130,9 +131,10 @@ async function callModel({ model, prompt }) {
 
   const provider = process.env.OPENROUTER_PROVIDER || 'openrouter';
   const grant = { missionId, provider, model: grantModel, expiresAt: Date.now() + grantTtlMin * 60000, budgetUSD };
-  const ran = await runner.runBoard({ roomId, proposal, seats: manifest.seats, chairModel: manifest.chairModel, grant, seatInstructions, boardDir: manifestDir, openerSeatId: manifest.openerSeat });
+  const ran = await runner.runBoard({ roomId, proposal, seats: manifest.seats, chairModel: manifest.chairModel, grant, seatInstructions, boardDir: manifestDir, openerSeatId: manifest.openerSeat, criticModel: manifest.criticModel });
   if (!ran.ok) { console.error('run refused/failed:', JSON.stringify(ran)); process.exit(1); }
   const closed = council.close(roomId);
   console.log('\nRESULT:');
   console.log(JSON.stringify({ debateId: ran.result.debateId, escalated: ran.result.escalated, models: ran.result.receipt.models, locked: ran.result.locked, usage: ran.result.usage, receiptHash: ran.result.receipt.receiptHash, minutesHash: closed.ok ? closed.receipt.receiptHash : null }, null, 2));
 })().catch(e => { console.error('fatal:', e && e.message ? e.message : String(e)); process.exit(1); });
+

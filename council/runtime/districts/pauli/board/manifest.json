@@ -1,5 +1,5 @@
 {
-  "_comment": "Public reference subset. Some seats have only source indexes, not full profiles or tested workflows. Offline tests do not authorize live calls.",
+  "_comment": "Public reference subset. Some seats have only source indexes, not full profiles or tested workflows. Offline tests do not authorize live calls. Audit-gap fix 2026-12-09: +nick-saraev, +phil-jones, +charlie-morgan seats, +criticModel (board critic).",
   "chairModel": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
   "openerSeat": "king-doe",
   "seats": [
@@ -74,6 +74,25 @@
       "model": "google/gemma-4-31b-it:free",
       "weight": 1,
       "brain": "../../../../phlash/PROFILE.md"
+    },
+    {
+      "id": "nick-saraev",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "weight": 1,
+      "brain": "../../../../nick-saraev/SOURCES.md"
+    },
+    {
+      "id": "phil-jones",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "weight": 1,
+      "brain": "../../../../phil-jones/PROFILE.md"
+    },
+    {
+      "id": "charlie-morgan",
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "weight": 1,
+      "brain": "../../../../charlie-morgan/PROFILE.md"
     }
-  ]
+  ],
+  "criticModel": "nvidia/nemotron-3-ultra-550b-a55b:free"
 }
