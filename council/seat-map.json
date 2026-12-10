@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-20",
+ "generated": "2026-12-09",
  "open_folder": "https://drive.google.com/drive/folders/1teAYKPJD6Gs6VD45oxyU7Z8Pgwy6C21a",
  "seats": [
   {
@@ -193,6 +193,44 @@
     "SOURCES.md",
     "PROFILE.md",
     "PHRASES.md"
+   ]
+  },
+  {
+   "seat_id": "nick-saraev",
+   "display_name": "Nick Saraev",
+   "handle": "@nicksaraev (main + 1of10 channels)",
+   "coverage": "169 transcripts across 2 channels in Drive; repo sources index",
+   "drive_files": {},
+   "repo_dir": "council/nick-saraev/",
+   "repo_files": [
+    "SOURCES.md"
+   ]
+  },
+  {
+   "seat_id": "senra-judge",
+   "display_name": "David Senra (Founders) - judge seat",
+   "handle": "Founders podcast",
+   "coverage": "60 transcripts in Drive (judge role; not a board seat, no repo files)",
+   "drive_files": {},
+   "repo_dir": null,
+   "repo_files": [],
+   "note": "judge role per the board-mode decision; Drive folder https://drive.google.com/drive/folders/1NJO0vEIDHchspJU3LKg67-K50lGZ9r1w"
+  },
+  {
+   "seat_id": "charlie-morgan",
+   "display_name": "Charlie Morgan",
+   "handle": "@charliemofficial",
+   "coverage": "profile + 35 sources (2026 long-form, complete year); 165 shorts transcripts harvested, Drive upload pending",
+   "drive_files": {
+    "sources": "SOURCES.md",
+    "profile": "PROFILE.md",
+    "manifest": "MANIFEST.md",
+    "transcripts": "35 per-video .md files + ALL-TRANSCRIPTS.md"
+   },
+   "repo_dir": "council/charlie-morgan/",
+   "repo_files": [
+    "SOURCES.md",
+    "PROFILE.md"
    ]
   }
  ]

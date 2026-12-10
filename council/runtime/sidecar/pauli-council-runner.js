@@ -197,12 +197,17 @@ function makePauliCouncilRunner(deps) {
   /* BOARD MODE: same ASTRA gate, same receipts, N persona seats + a chair. Free-first: seats price
      from the same table (a free model is a $0 table entry - an unknown model is still refused). */
 
-  function estimateBoard({ proposal, seats, chairModel, openerSeatId }) {
+  function estimateBoard({ proposal, seats, chairModel, openerSeatId, criticModel }) {
     if (typeof proposal !== 'string' || !proposal.trim()) return bad('no-proposal', 'proposal text required');
     if (!Array.isArray(seats) || seats.length < 2) return bad('bad-seats', 'a board needs at least 2 seats');
     if (typeof chairModel !== 'string' || !chairModel.trim()) return bad('no-model', 'chairModel required');
     if (!priceOf(chairModel)) return bad('unpriced-model', 'no price table entry for ' + chairModel + ' (unknown models are never silently free)');
     if (seats.some(s => s.model === chairModel)) return bad('chair-conflict', 'chair must differ from every seat model (COUNCIL.md section 1 independence)');
+    if (criticModel !== undefined && criticModel !== null) {
+      if (typeof criticModel !== 'string' || !criticModel.trim()) return bad('no-model', 'criticModel must be a model id');
+      if (!priceOf(criticModel)) return bad('unpriced-model', 'no price table entry for ' + criticModel + ' (unknown models are never silently free)');
+      if (criticModel === chairModel) return bad('critic-conflict', 'critic must differ from the chair (independence, same rule as the seats)');
+    }
     for (const s of seats) {
       if (!s || typeof s.id !== 'string' || !s.id.trim()) return bad('bad-seat', 'every seat needs an id');
       if (typeof s.model !== 'string' || !s.model.trim()) return bad('no-model', 'seat ' + s.id + ' needs a model');
@@ -232,7 +237,14 @@ function makePauliCouncilRunner(deps) {
       t.withHeadroomUSD = t.costUSD * headroomFactor;
       turns.push(t);
     });
-    const chairTokens = proposalTokens + openerTokens + seats.length * 2 * expectedOutputTokens;
+    if (criticModel) { // the critic argues against the consensus after the argument round, before the chair rules
+      const criticTokens = proposalTokens + openerTokens + seats.length * 2 * expectedOutputTokens;
+      const t = { role: 'critic', model: criticModel, inputTokens: criticTokens, expectedOutputTokens, math: 'antithesis: proposal + ' + (seats.length * 2) + ' statements in, ' + expectedOutputTokens + ' out' };
+      t.costUSD = turnCost(criticModel, t.inputTokens, t.expectedOutputTokens);
+      t.withHeadroomUSD = t.costUSD * headroomFactor;
+      turns.push(t);
+    }
+    const chairTokens = proposalTokens + openerTokens + seats.length * 2 * expectedOutputTokens + (criticModel ? expectedOutputTokens : 0); // the chair also reads the critic's antithesis
     const chair = { role: 'chair', model: chairModel, inputTokens: chairTokens, expectedOutputTokens, math: 'proposal + ' + (seats.length * 2) + ' statements (2 rounds) + tally in, ' + expectedOutputTokens + ' out' };
     chair.costUSD = turnCost(chairModel, chairTokens, expectedOutputTokens);
     chair.withHeadroomUSD = chair.costUSD * headroomFactor;
@@ -241,10 +253,10 @@ function makePauliCouncilRunner(deps) {
     return ok({
       estimate: {
         mode: 'board', proposalTokens, seats: seats.length, rounds: 2, opener: openerSeat ? openerSeat.id : null,
-        models: { chair: chairModel, seats: Object.fromEntries(seats.map(s => [s.id, s.model])) },
+        models: { chair: chairModel, critic: criticModel || null, seats: Object.fromEntries(seats.map(s => [s.id, s.model])) },
         expectedOutputTokensPerTurn: expectedOutputTokens, headroomFactor,
         turns, totalCostUSD,
-        astra: isAstraModel(chairModel) || seats.some(s => isAstraModel(s.model))
+        astra: isAstraModel(chairModel) || (criticModel ? isAstraModel(criticModel) : false) || seats.some(s => isAstraModel(s.model))
       }
     });
   }
@@ -266,7 +278,21 @@ function makePauliCouncilRunner(deps) {
       '\nAnswer ONLY as JSON: {"position": "<paragraph>", "vote": "APPROVE" | "REJECT" | "MODIFY", "reason": "<one line>"}';
   }
 
-  function chairPromptFor(visible, instructions, skillIds, openerBrief) {
+  function criticPromptFor(visible, openerBrief) {
+    let body = 'PROPOSAL:\n' + visible.proposal + '\n';
+    if (openerBrief) {
+      body += '\nOPENING DISCOVERY BRIEF from the head seat (' + openerBrief.seat + ') - questions and framing only:\n' + openerBrief.text + '\n';
+    }
+    for (const s of visible.statements || []) {
+      body += '\nROUND ' + (s.round || 1) + ' - SEAT ' + s.seat + ' (voted ' + s.vote + '):\n' + s.text + '\nreason: ' + s.reason + '\n';
+    }
+    const t = visible.tally || { APPROVE: 0, REJECT: 0, MODIFY: 0 };
+    body += '\nWEIGHTED TALLY (final votes): APPROVE=' + t.APPROVE + ' REJECT=' + t.REJECT + ' MODIFY=' + t.MODIFY + '\n';
+    return 'You are the CRITIC of this board of advisors. You are NOT the chair and you do NOT rule; your antithesis is not a vote and the chair may overrule you. Attack the emerging consensus: the strongest case against it, the assumption most likely to be wrong, and the risks the chair must weigh before ruling.' + body +
+      '\nAnswer ONLY as JSON: {"antithesis": "<one paragraph>", "risks": ["<risk 1>", "<risk 2>", "<risk 3>"]}';
+  }
+
+  function chairPromptFor(visible, instructions, skillIds, openerBrief, criticBrief) {
     let body = 'PROPOSAL:\n' + visible.proposal + '\n';
     if (openerBrief) {
       body += '\nOPENING DISCOVERY BRIEF from the head seat (' + openerBrief.seat + ') - questions and framing only, NOT a position and NO vote:\n' + openerBrief.text + '\n';
@@ -276,6 +302,9 @@ function makePauliCouncilRunner(deps) {
     }
     const t = visible.tally || { APPROVE: 0, REJECT: 0, MODIFY: 0 };
     body += '\nWEIGHTED TALLY (final votes): APPROVE=' + t.APPROVE + ' REJECT=' + t.REJECT + ' MODIFY=' + t.MODIFY + '\n';
+    if (criticBrief) {
+      body += '\nCRITIC BRIEF - the independent critic\'s antithesis (NOT a vote, NOT a ruling; weigh it, you still rule):\n' + criticBrief.antithesis + '\nrisks: ' + (criticBrief.risks || []).join('; ') + '\n';
+    }
     const extra = instructions && instructions.chair ? '\nMISSION INSTRUCTIONS:\n' + instructions.chair + '\n' : '';
     return 'You are the CHAIR of this board of advisors. Each seat answered blind in round 1, then argued in round 2 - round-2 votes are final. Summarize the debate in your reasoning, weigh the final votes (weights are not votes to count blindly - judge the arguments), then lock the ruling.' + extra + '\n' + body +
       '\nAnswer ONLY as JSON: {"ruling": "APPROVE" | "REJECT" | "MODIFY" | "halt", "modifications": "<if MODIFY, the new proposal text>", "judge_reasoning": "<one paragraph>", "recommendation": "<the scored recommendation the owner acts on>", "scores": {"confidence": 0-10, "dissent": 0-10}' +
@@ -284,10 +313,11 @@ function makePauliCouncilRunner(deps) {
         : '') + '}';
   }
 
-  async function runBoard({ roomId, proposal, seats, chairModel, grant, seatInstructions, boardDir, openerSeatId }) {
-    const est = estimateBoard({ proposal, seats, chairModel, openerSeatId });
+  async function runBoard({ roomId, proposal, seats, chairModel, grant, seatInstructions, boardDir, openerSeatId, criticModel }) {
+    const est = estimateBoard({ proposal, seats, chairModel, openerSeatId, criticModel });
     if (!est.ok) return est;
     const modelMap = { chair: chairModel };
+    if (criticModel) modelMap['critic'] = criticModel;
     seats.forEach(s => { modelMap['seat:' + s.id] = s.model; });
     const grantError = validateGrant(grant, modelMap, est.estimate);
     if (grantError) return grantError;
@@ -342,10 +372,32 @@ function makePauliCouncilRunner(deps) {
     }
     }
 
+    let criticBrief = null;
+    if (criticModel) { // the critic sees what the chair sees and argues against the consensus before the ruling
+      const kview = council.boardView(roomId, debateId, 'chair');
+      if (!kview.ok) return kview;
+      const kresp = await callModel({ model: criticModel, role: 'critic', prompt: criticPromptFor(kview.visible, openerBrief), missionId: grant.missionId });
+      if (!kresp || typeof kresp.text !== 'string' || !kresp.text.trim()) {
+        return bad('worker-failed', 'critic worker returned no text - debate ' + debateId + ' left open for retry');
+      }
+      let kverdict;
+      try { kverdict = JSON.parse(kresp.text); } catch (_) {
+        return bad('critic-unparseable', 'critic output is not the {antithesis, risks} JSON - debate ' + debateId + ' left open for review');
+      }
+      if (typeof kverdict.antithesis !== 'string' || !kverdict.antithesis.trim()) {
+        return bad('critic-empty', 'critic returned an empty antithesis - debate ' + debateId + ' left open for review');
+      }
+      criticBrief = { model: criticModel, antithesis: kverdict.antithesis, risks: Array.isArray(kverdict.risks) ? kverdict.risks.slice(0, 10) : [] };
+      if (kresp.usage && typeof kresp.usage.costUSD === 'number') {
+        usage.turns.push({ role: 'critic', model: criticModel, usage: kresp.usage });
+        usage.totalCostUSD += kresp.usage.costUSD;
+      }
+    }
+
     const cvres = council.boardView(roomId, debateId, 'chair');
     if (!cvres.ok) return cvres;
     const boardSkillIds = boardDir ? loadRegistry(boardDir).skills.map(s => s.id) : [];
-    const judged = await callModel({ model: chairModel, role: 'chair', prompt: chairPromptFor(cvres.visible, seatInstructions, boardSkillIds, openerBrief), missionId: grant.missionId });
+    const judged = await callModel({ model: chairModel, role: 'chair', prompt: chairPromptFor(cvres.visible, seatInstructions, boardSkillIds, openerBrief, criticBrief), missionId: grant.missionId });
     if (!judged || typeof judged.text !== 'string' || !judged.text.trim()) {
       return bad('worker-failed', 'chair worker returned no text - debate ' + debateId + ' left open for retry');
     }
@@ -372,6 +424,7 @@ function makePauliCouncilRunner(deps) {
       debateId, roomId, mode: 'board',
       models: { chair: chairModel, seats: Object.fromEntries(seats.map(s => [s.id, s.model])), opener: openerBrief ? openerBrief.seat : null },
       openerBrief: openerBrief ? openerBrief.text : null,
+      criticBrief: criticBrief ? { model: criticBrief.model, antithesis: criticBrief.antithesis, risks: criticBrief.risks } : null,
       missionId: grant.missionId,
       grant: { provider: grant.provider, model: grant.model, budgetUSD: grant.budgetUSD, expiresAt: grant.expiresAt },
       estimate: est.estimate,
@@ -391,6 +444,7 @@ function makePauliCouncilRunner(deps) {
     for (const [id, model] of Object.entries(overrides || {})) {
       if (typeof model !== 'string' || !model.trim()) return bad('no-model', 'override for ' + id + ' needs a model id');
       if (id === 'chair') { out.chairModel = model; continue; }
+      if (id === 'critic') { out.criticModel = model; continue; }
       const seat = (out.seats || []).find(s => s.id === id);
       if (!seat) return bad('unknown-seat', 'no seat ' + id + ' in this manifest');
       seat.model = model;
@@ -402,3 +456,4 @@ function makePauliCouncilRunner(deps) {
 }
 
 module.exports = { makePauliCouncilRunner };
+

@@ -1,6 +1,6 @@
 (async () => {
 /* pauli-board (board mode: persona seats, weighted vote, chair ruling - built INTO the council) —
-   headless proof: board debates open with 2..13 seats and an independent chair; BLIND-FIRST: every
+   headless proof: board debates open with 2..16 seats and an independent chair; BLIND-FIRST: every
    seat locks its round-1 position seeing only the proposal, then round 2 shows every round-1
    position and each seat argues to a final vote; the tally counts only final votes; the chair
    summarizes and locks the section-3 contract extended with statements, rounds, seat->model map,
@@ -48,9 +48,11 @@ const mkRoom = council => council.openRoom({ participants: [{ id: 'p1' }] }).roo
   A.ok(live.seats.some(s => s.id === 'kallaway'), 'live manifest includes the kallaway seat');
   A.ok(c.startBoardDebate(r, { proposal: PROPOSAL, seats, chairModel: CHAIR }).ok, 'a board with ALL ' + seats.length + ' live manifest seats opens');
   const c2 = mkCouncil(); const r2 = mkRoom(c2);
-  const tooMany = Array.from({ length: 13 }, (_, i) => ({ id: 's' + i, model: 'free-seat' }));
-  const wayTooMany = Array.from({ length: 14 }, (_, i) => ({ id: 's' + i, model: 'free-seat' }));
-  A.ok(!c2.startBoardDebate(r2, { proposal: PROPOSAL, seats: wayTooMany, chairModel: CHAIR }).ok, '14 seats still refused (cap is 13, raised for the king-doe head seat)');
+  const tooMany = Array.from({ length: 16 }, (_, i) => ({ id: 's' + i, model: 'free-seat' }));
+  const wayTooMany = Array.from({ length: 17 }, (_, i) => ({ id: 's' + i, model: 'free-seat' }));
+  A.ok(c2.startBoardDebate(r2, { proposal: PROPOSAL, seats: tooMany, chairModel: CHAIR }).ok, '16 seats open (cap raised for the audit-gap seats)');
+  const r3 = c2.openRoom({ participants: [{ id: 'p2' }] }).roomId;
+  A.ok(!c2.startBoardDebate(r3, { proposal: PROPOSAL, seats: wayTooMany, chairModel: CHAIR }).ok, '17 seats still refused (cap is 16)');
 }
 
 // --- council rules: opening a board ----------------------------------------
@@ -232,6 +234,37 @@ const freeEst = freeRunner.estimateBoard({ proposal: PROPOSAL, seats: freeSeats,
 A.eq(freeEst.estimate.totalCostUSD, 0, 'all-free board estimates $0');
 A.ok(!freeRunner.estimateBoard({ proposal: PROPOSAL, seats: freeSeats, chairModel: 'free-chair' }).estimate.astra, 'no astra in free lineup');
 
+// --- runner: the board critic (antithesis after the argument round, before the chair) ---
+council = mkCouncil();
+const criticStub = (req) => {
+  calls.push(req);
+  if (req.role === 'critic') return { text: JSON.stringify({ antithesis: 'consensus prices demand that was never measured', risks: ['thin niche', 'support cost', 'no proof of willingness to pay'] }), usage: { costUSD: 0 } };
+  if (req.role === 'chair') return { text: JSON.stringify({ ruling: 'APPROVE', judge_reasoning: 'weighed the critic', recommendation: 'ship the pilot', scores: { confidence: 8, dissent: 2 } }), usage: { costUSD: 0.02 } };
+  return { text: JSON.stringify({ position: req.seat + ' position', vote: 'APPROVE', reason: 'r' }), usage: { costUSD: 0 } };
+};
+calls.length = 0;
+runner = mkRunner(council, criticStub);
+const cEst = runner.estimateBoard({ proposal: PROPOSAL, seats: SEATS, chairModel: CHAIR, criticModel: 'free-seat' });
+A.eq(cEst.ok, true, 'estimate with a critic succeeds');
+A.eq(cEst.estimate.turns.length, 8, 'estimate adds the critic turn (3 blind + 3 argument + critic + chair)');
+A.eq(cEst.estimate.turns[6].role, 'critic', 'critic priced between the argument round and the chair');
+A.eq(cEst.estimate.models.critic, 'free-seat', 'estimate names the critic model');
+A.ok(!runner.estimateBoard({ proposal: PROPOSAL, seats: SEATS, chairModel: CHAIR, criticModel: CHAIR }).ok, 'critic sharing the chair model refused (independence)');
+A.ok(!runner.estimateBoard({ proposal: PROPOSAL, seats: SEATS, chairModel: CHAIR, criticModel: 'mystery' }).ok, 'unpriced critic model refused');
+roomId = mkRoom(council);
+const cran = await runner.runBoard({ roomId, proposal: PROPOSAL, seats: SEATS, chairModel: CHAIR, criticModel: 'free-seat', grant: GRANT });
+A.eq(cran.ok, true, 'board run with a critic executes');
+A.eq(calls.map(c => c.role).join(','), 'seat,seat,seat,seat,seat,seat,critic,chair', 'critic speaks after the argument round, before the chair');
+A.ok(calls[6].prompt.includes('CRITIC'), 'critic prompt declares the role');
+A.ok(calls[7].prompt.includes('consensus prices demand that was never measured'), 'chair prompt carries the critic antithesis');
+A.eq(cran.result.receipt.criticBrief.model, 'free-seat', 'receipt names the critic model');
+A.eq(cran.result.receipt.criticBrief.risks.length, 3, 'receipt carries the critic risks');
+council = mkCouncil();
+const badCritic = mkRunner(council, (req) => ({ text: req.role === 'critic' ? 'not json' : (req.role === 'chair' ? '{}' : JSON.stringify({ position: 'p', vote: 'APPROVE', reason: 'r' })) }));
+A.eq((await badCritic.runBoard({ roomId: mkRoom(council), proposal: PROPOSAL, seats: SEATS, chairModel: CHAIR, criticModel: 'free-seat', grant: GRANT })).error, 'critic-unparseable', 'non-JSON critic output refuses cleanly');
+const ovrC = runner.applyModelOverrides({ chairModel: CHAIR, criticModel: 'free-seat', seats: SEATS }, { critic: 'grok-4.5' });
+A.eq(ovrC.manifest.criticModel, 'grok-4.5', 'critic model overridable like any seat');
+
 A.report();
 
 /* CLI input guards (OCR run 38838498928 findings): bad --grant-ttl-min, unreadable
@@ -266,3 +299,4 @@ A.report();
 }
 
 })().catch(e => { console.error(e); process.exit(1); });
+
