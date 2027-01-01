@@ -10,8 +10,8 @@ const manifest = JSON.parse(fs.readFileSync(path.join(boardDir, 'manifest.json')
 const map = JSON.parse(fs.readFileSync(path.join(root, 'seat-map.json')));
 const ids = new Set(map.seats.map(s => s.seat_id));
 assert.ok(ids.size >= 12); // seat-map may list more seats than the board manifest
-assert.equal(manifest.seats.length, 16);
-assert.equal(new Set(manifest.seats.map(s => s.id)).size, 16);
+assert.equal(manifest.seats.length, 17);
+assert.equal(new Set(manifest.seats.map(s => s.id)).size, 17);
 for (const seat of manifest.seats) {
   assert.ok(ids.has(seat.id));
   const file = path.resolve(boardDir, seat.brain);
@@ -44,4 +44,4 @@ assert.match(redirected.stderr, /custom API endpoints are disabled/);
 const code = fs.readFileSync(cli, 'utf8');
 assert.match(code, /redirect: 'error'/);
 assert.match(code, /const apiEndpoint = 'https:\/\/openrouter\.ai\/api\/v1\/chat\/completions'/);
-console.log('public-package: OK (16 seats, paths, registry, offline CLI and endpoint refusal)');
+console.log('public-package: OK (17 seats, paths, registry, offline CLI and endpoint refusal)');

@@ -36,6 +36,7 @@ that folder) maps every seat ID to its exact files in both places.
 - nick-saraev/ - Nick Saraev (@nicksaraev + @nicksaraevdaily). 169 sources (no profile yet).
 - phil-jones/ - Phil Jones, Exactly What to Say (@exactlywhattosay). profile + exact-phrases wiki + 75 sources.
 - ben-heath/ - Ben Heath (@benheathgoogleads), Google Ads. profile + 245 sources.
+- aprilynne-alter/ - Aprilynne Alter (@AprilynneAlter), YouTube packaging and growth (Felipe El Tigre). profile + 48 sources.
 - skeptic/ - The Skeptic (persona-only). persona note (no corpus).
 
 ## Boundaries

@@ -98,6 +98,12 @@
       "model": "google/gemma-4-31b-it:free",
       "weight": 1,
       "brain": "../../../../ben-heath/PROFILE.md"
+    },
+    {
+      "id": "aprilynne-alter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "weight": 1,
+      "brain": "../../../../aprilynne-alter/PROFILE.md"
     }
   ],
   "criticModel": "nvidia/nemotron-3-ultra-550b-a55b:free"
