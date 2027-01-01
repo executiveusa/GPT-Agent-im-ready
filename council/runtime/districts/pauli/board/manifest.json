@@ -92,6 +92,12 @@
       "model": "google/gemma-4-26b-a4b-it:free",
       "weight": 1,
       "brain": "../../../../charlie-morgan/PROFILE.md"
+    },
+    {
+      "id": "ben-heath",
+      "model": "google/gemma-4-31b-it:free",
+      "weight": 1,
+      "brain": "../../../../ben-heath/PROFILE.md"
     }
   ],
   "criticModel": "nvidia/nemotron-3-ultra-550b-a55b:free"

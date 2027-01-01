@@ -232,6 +232,19 @@
     "SOURCES.md",
     "PROFILE.md"
    ]
+  },
+  {
+   "seat_id": "ben-heath",
+   "display_name": "Ben Heath",
+   "handle": "@benheathgoogleads",
+   "coverage": "profile + 245 sources (240 full transcripts, 4 partial, 1 missing)",
+   "drive_files": {},
+   "repo_dir": "council/ben-heath/",
+   "repo_files": [
+    "PROFILE.md",
+    "SOURCES.md"
+   ],
+   "note": "transcripts in the owner's private Drive; Google Ads seat"
   }
  ]
 }
