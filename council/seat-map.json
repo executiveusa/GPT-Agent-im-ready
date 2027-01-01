@@ -245,6 +245,19 @@
     "SOURCES.md"
    ],
    "note": "transcripts in the owner's private Drive; Google Ads seat"
+  },
+  {
+   "seat_id": "aprilynne-alter",
+   "display_name": "Aprilynne Alter",
+   "handle": "@AprilynneAlter",
+   "coverage": "profile + 48 sources (48 transcripts)",
+   "drive_files": {},
+   "repo_dir": "council/aprilynne-alter/",
+   "repo_files": [
+    "PROFILE.md",
+    "SOURCES.md"
+   ],
+   "note": "transcripts in the owner's private Drive; YouTube seat, owner scoped it to Felipe El Tigre"
   }
  ]
 }
